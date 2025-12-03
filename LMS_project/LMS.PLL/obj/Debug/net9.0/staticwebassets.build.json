@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "fGmIWq6yehTua+yR3dcgLy13Nj+FZZyKVwfQUMiyrnw=",
+  "Hash": "NTL46Ly8p3BIyDfqudX76ydxsHdEd9cGXGzZDCl+6mQ=",
   "Source": "LMS.PLL",
   "BasePath": "_content/LMS.PLL",
   "Mode": "Default",
@@ -10,17 +10,17 @@
     {
       "Name": "LMS.PLL\\wwwroot",
       "Source": "LMS.PLL",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\",
       "BasePath": "_content/LMS.PLL",
       "Pattern": "**"
     }
   ],
   "Assets": [
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\1k3pf4b2dm-1iju49pxjl.gz",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\1k3pf4b2dm-1iju49pxjl.gz",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min#[.{fingerprint=1iju49pxjl}]?.js.gz",
       "AssetKind": "All",
@@ -28,20 +28,20 @@
       "AssetRole": "Alternative",
       "AssetMergeBehavior": "",
       "AssetMergeSource": "",
-      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
       "Fingerprint": "lgkcfx1nal",
       "Integrity": "lVW9OcXIlwEnVcrybbAKvOLFreW1KulyQb0+xSAn0LI=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\24cndmxhhi-hfj8g4id1n.gz",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\24cndmxhhi-hfj8g4id1n.gz",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min#[.{fingerprint=hfj8g4id1n}]?.css.gz",
       "AssetKind": "All",
@@ -49,20 +49,20 @@
       "AssetRole": "Alternative",
       "AssetMergeBehavior": "",
       "AssetMergeSource": "",
-      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
       "Fingerprint": "ysitnpwyox",
       "Integrity": "cv9+JbHkvy1Gl7/RFyvtkaG53kwWeK8XrV8P9l3URic=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\6sgo9wl7pa-6t9nxjw50e.gz",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\6sgo9wl7pa-6t9nxjw50e.gz",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "lib/jquery/dist/jquery.min#[.{fingerprint=6t9nxjw50e}]?.js.gz",
       "AssetKind": "All",
@@ -70,20 +70,20 @@
       "AssetRole": "Alternative",
       "AssetMergeBehavior": "",
       "AssetMergeSource": "",
-      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
       "Fingerprint": "5kg5nrz4zh",
       "Integrity": "6ymgcSgQQPDO4lQ06Rc2lxMuC3j1mzJkZfL89a0lI4c=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js"
+      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\7yo9tsbsky-7m23mmqjst.gz",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\7yo9tsbsky-7m23mmqjst.gz",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "js/site#[.{fingerprint=7m23mmqjst}]?.js.gz",
       "AssetKind": "All",
@@ -91,20 +91,20 @@
       "AssetRole": "Alternative",
       "AssetMergeBehavior": "",
       "AssetMergeSource": "",
-      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\js\\site.js",
+      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\js\\site.js",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
       "Fingerprint": "c0q8m9q4x4",
       "Integrity": "rG+Lb5Cbi/hHoRKW8vEzmJ+lMQ2yHqyNbna9jcpt+Uc=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\js\\site.js"
+      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\js\\site.js"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\84qffqage1-2t9attl33k.gz",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\84qffqage1-2t9attl33k.gz",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min#[.{fingerprint=2t9attl33k}]?.js.gz",
       "AssetKind": "All",
@@ -112,20 +112,20 @@
       "AssetRole": "Alternative",
       "AssetMergeBehavior": "",
       "AssetMergeSource": "",
-      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
       "Fingerprint": "f91mddhjul",
       "Integrity": "4wAo0JmANZFmkSE4WBvrwMXkcQnqtoYgdeZkhyPvvF4=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
+      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\jygwt54bso-grav12itif.gz",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\jygwt54bso-grav12itif.gz",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "css/site#[.{fingerprint=grav12itif}]?.css.gz",
       "AssetKind": "All",
@@ -133,20 +133,20 @@
       "AssetRole": "Alternative",
       "AssetMergeBehavior": "",
       "AssetMergeSource": "",
-      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\css\\site.css",
+      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\css\\site.css",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
       "Fingerprint": "54cjp8y128",
       "Integrity": "Ff3DTDGtlad373glOBBnYuI90M1Cq25dKUSrjhh31Mw=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\css\\site.css"
+      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\css\\site.css"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\mdlarpwgaw-frn32bbx1y.gz",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\mdlarpwgaw-frn32bbx1y.gz",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate.min#[.{fingerprint=frn32bbx1y}]?.js.gz",
       "AssetKind": "All",
@@ -154,20 +154,20 @@
       "AssetRole": "Alternative",
       "AssetMergeBehavior": "",
       "AssetMergeSource": "",
-      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
       "Fingerprint": "p8x8gebpyn",
       "Integrity": "SVLtZu7aoNtDMUJMc0klz5jht0+NC3N74FyTKlGerHw=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\css\\site.css",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\css\\site.css",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "css/site#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -185,10 +185,10 @@
       "OriginalItemSpec": "wwwroot\\css\\site.css"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\js\\site.js",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\js\\site.js",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "js/site#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -206,10 +206,10 @@
       "OriginalItemSpec": "wwwroot\\js\\site.js"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -227,10 +227,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -248,10 +248,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -269,10 +269,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate.min#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -290,10 +290,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "lib/jquery/dist/jquery.min#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -311,10 +311,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.js"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.jpg",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.jpg",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "uploads/1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -332,10 +332,10 @@
       "OriginalItemSpec": "wwwroot\\uploads\\1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.jpg"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\2_1_20251028211922_553329645_875938414875236_687263953861341063_n.jpg",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\2_1_20251028211922_553329645_875938414875236_687263953861341063_n.jpg",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "uploads/2_1_20251028211922_553329645_875938414875236_687263953861341063_n#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -353,10 +353,10 @@
       "OriginalItemSpec": "wwwroot\\uploads\\2_1_20251028211922_553329645_875938414875236_687263953861341063_n.jpg"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "uploads/profiles/1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -374,10 +374,31 @@
       "OriginalItemSpec": "wwwroot\\uploads\\profiles\\1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221559_fdasf.png",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\1_20251203072941_e400c4d3-0af1-4deb-8515-50a5c0ecbdef.jpeg",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "uploads/profiles/1_20251203072941_e400c4d3-0af1-4deb-8515-50a5c0ecbdef#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3ltdp8ztrq",
+      "Integrity": "ByAv1O2fkNwHGF2PD2GbyfrzYFCjUMrpQ5Ikch0k1bs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\profiles\\1_20251203072941_e400c4d3-0af1-4deb-8515-50a5c0ecbdef.jpeg"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221559_fdasf.png",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "uploads/profiles/2_20251028221559_fdasf#[.{fingerprint}]?.png",
       "AssetKind": "All",
@@ -395,10 +416,10 @@
       "OriginalItemSpec": "wwwroot\\uploads\\profiles\\2_20251028221559_fdasf.png"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221614_fdasf.png",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221614_fdasf.png",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "uploads/profiles/2_20251028221614_fdasf#[.{fingerprint}]?.png",
       "AssetKind": "All",
@@ -416,10 +437,10 @@
       "OriginalItemSpec": "wwwroot\\uploads\\profiles\\2_20251028221614_fdasf.png"
     },
     {
-      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028222457_fdasf.png",
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028222457_fdasf.png",
       "SourceId": "LMS.PLL",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\",
       "BasePath": "_content/LMS.PLL",
       "RelativePath": "uploads/profiles/2_20251028222457_fdasf#[.{fingerprint}]?.png",
       "AssetKind": "All",
@@ -435,12 +456,33 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\uploads\\profiles\\2_20251028222457_fdasf.png"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251203073151_Thrive-During-Finals.png",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "uploads/profiles/2_20251203073151_Thrive-During-Finals#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hg6r2fonnp",
+      "Integrity": "j4g99XNtRPHnZZSZUM6IuP/jOJc1CggufUEU4FGgr84=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\profiles\\2_20251203073151_Thrive-During-Finals.png"
     }
   ],
   "Endpoints": [
     {
       "Route": "css/site.css",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\jygwt54bso-grav12itif.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\jygwt54bso-grav12itif.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
@@ -495,7 +537,7 @@
     },
     {
       "Route": "css/site.css",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\css\\site.css",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\css\\site.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -532,7 +574,7 @@
     },
     {
       "Route": "css/site.css.gz",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\jygwt54bso-grav12itif.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\jygwt54bso-grav12itif.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -577,7 +619,7 @@
     },
     {
       "Route": "css/site.grav12itif.css",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\jygwt54bso-grav12itif.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\jygwt54bso-grav12itif.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
@@ -640,7 +682,7 @@
     },
     {
       "Route": "css/site.grav12itif.css",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\css\\site.css",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\css\\site.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -685,7 +727,7 @@
     },
     {
       "Route": "css/site.grav12itif.css.gz",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\jygwt54bso-grav12itif.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\jygwt54bso-grav12itif.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -738,7 +780,7 @@
     },
     {
       "Route": "js/site.7m23mmqjst.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\7yo9tsbsky-7m23mmqjst.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\7yo9tsbsky-7m23mmqjst.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
@@ -801,7 +843,7 @@
     },
     {
       "Route": "js/site.7m23mmqjst.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\js\\site.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\js\\site.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -846,7 +888,7 @@
     },
     {
       "Route": "js/site.7m23mmqjst.js.gz",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\7yo9tsbsky-7m23mmqjst.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\7yo9tsbsky-7m23mmqjst.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -899,7 +941,7 @@
     },
     {
       "Route": "js/site.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\7yo9tsbsky-7m23mmqjst.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\7yo9tsbsky-7m23mmqjst.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
@@ -954,7 +996,7 @@
     },
     {
       "Route": "js/site.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\js\\site.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\js\\site.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -991,7 +1033,7 @@
     },
     {
       "Route": "js/site.js.gz",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\7yo9tsbsky-7m23mmqjst.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\7yo9tsbsky-7m23mmqjst.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1036,7 +1078,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.min.css",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\24cndmxhhi-hfj8g4id1n.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\24cndmxhhi-hfj8g4id1n.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
@@ -1091,7 +1133,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.min.css",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1128,7 +1170,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.min.css.gz",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\24cndmxhhi-hfj8g4id1n.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\24cndmxhhi-hfj8g4id1n.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1173,7 +1215,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.min.hfj8g4id1n.css",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\24cndmxhhi-hfj8g4id1n.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\24cndmxhhi-hfj8g4id1n.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
@@ -1236,7 +1278,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.min.hfj8g4id1n.css",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1281,7 +1323,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.min.hfj8g4id1n.css.gz",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\24cndmxhhi-hfj8g4id1n.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\24cndmxhhi-hfj8g4id1n.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1334,7 +1376,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.1iju49pxjl.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\1k3pf4b2dm-1iju49pxjl.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\1k3pf4b2dm-1iju49pxjl.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
@@ -1397,7 +1439,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.1iju49pxjl.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1442,7 +1484,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.1iju49pxjl.js.gz",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\1k3pf4b2dm-1iju49pxjl.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\1k3pf4b2dm-1iju49pxjl.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1495,7 +1537,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\1k3pf4b2dm-1iju49pxjl.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\1k3pf4b2dm-1iju49pxjl.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
@@ -1550,7 +1592,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1587,7 +1629,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.js.gz",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\1k3pf4b2dm-1iju49pxjl.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\1k3pf4b2dm-1iju49pxjl.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1632,7 +1674,7 @@
     },
     {
       "Route": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.2t9attl33k.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\84qffqage1-2t9attl33k.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\84qffqage1-2t9attl33k.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
@@ -1695,7 +1737,7 @@
     },
     {
       "Route": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.2t9attl33k.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1740,7 +1782,7 @@
     },
     {
       "Route": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.2t9attl33k.js.gz",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\84qffqage1-2t9attl33k.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\84qffqage1-2t9attl33k.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1793,7 +1835,7 @@
     },
     {
       "Route": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\84qffqage1-2t9attl33k.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\84qffqage1-2t9attl33k.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
@@ -1848,7 +1890,7 @@
     },
     {
       "Route": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1885,7 +1927,7 @@
     },
     {
       "Route": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js.gz",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\84qffqage1-2t9attl33k.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\84qffqage1-2t9attl33k.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1930,7 +1972,7 @@
     },
     {
       "Route": "lib/jquery-validation/dist/jquery.validate.min.frn32bbx1y.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\mdlarpwgaw-frn32bbx1y.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\mdlarpwgaw-frn32bbx1y.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
@@ -1993,7 +2035,7 @@
     },
     {
       "Route": "lib/jquery-validation/dist/jquery.validate.min.frn32bbx1y.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2038,7 +2080,7 @@
     },
     {
       "Route": "lib/jquery-validation/dist/jquery.validate.min.frn32bbx1y.js.gz",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\mdlarpwgaw-frn32bbx1y.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\mdlarpwgaw-frn32bbx1y.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2091,7 +2133,7 @@
     },
     {
       "Route": "lib/jquery-validation/dist/jquery.validate.min.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\mdlarpwgaw-frn32bbx1y.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\mdlarpwgaw-frn32bbx1y.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
@@ -2146,7 +2188,7 @@
     },
     {
       "Route": "lib/jquery-validation/dist/jquery.validate.min.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2183,7 +2225,7 @@
     },
     {
       "Route": "lib/jquery-validation/dist/jquery.validate.min.js.gz",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\mdlarpwgaw-frn32bbx1y.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\mdlarpwgaw-frn32bbx1y.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2228,7 +2270,7 @@
     },
     {
       "Route": "lib/jquery/dist/jquery.min.6t9nxjw50e.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\6sgo9wl7pa-6t9nxjw50e.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\6sgo9wl7pa-6t9nxjw50e.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
@@ -2291,7 +2333,7 @@
     },
     {
       "Route": "lib/jquery/dist/jquery.min.6t9nxjw50e.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2336,7 +2378,7 @@
     },
     {
       "Route": "lib/jquery/dist/jquery.min.6t9nxjw50e.js.gz",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\6sgo9wl7pa-6t9nxjw50e.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\6sgo9wl7pa-6t9nxjw50e.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2389,7 +2431,7 @@
     },
     {
       "Route": "lib/jquery/dist/jquery.min.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\6sgo9wl7pa-6t9nxjw50e.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\6sgo9wl7pa-6t9nxjw50e.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
@@ -2444,7 +2486,7 @@
     },
     {
       "Route": "lib/jquery/dist/jquery.min.js",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2481,7 +2523,7 @@
     },
     {
       "Route": "lib/jquery/dist/jquery.min.js.gz",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\6sgo9wl7pa-6t9nxjw50e.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\6sgo9wl7pa-6t9nxjw50e.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2526,7 +2568,7 @@
     },
     {
       "Route": "uploads/1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.jpg",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.jpg",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2563,7 +2605,7 @@
     },
     {
       "Route": "uploads/1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.lz8r684ywz.jpg",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.jpg",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2608,7 +2650,7 @@
     },
     {
       "Route": "uploads/2_1_20251028211922_553329645_875938414875236_687263953861341063_n.0itdbuccgt.jpg",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\2_1_20251028211922_553329645_875938414875236_687263953861341063_n.jpg",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\2_1_20251028211922_553329645_875938414875236_687263953861341063_n.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2653,7 +2695,7 @@
     },
     {
       "Route": "uploads/2_1_20251028211922_553329645_875938414875236_687263953861341063_n.jpg",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\2_1_20251028211922_553329645_875938414875236_687263953861341063_n.jpg",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\2_1_20251028211922_553329645_875938414875236_687263953861341063_n.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2690,7 +2732,7 @@
     },
     {
       "Route": "uploads/profiles/1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.irysmusxbm.jpg",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2735,7 +2777,7 @@
     },
     {
       "Route": "uploads/profiles/1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2771,8 +2813,90 @@
       ]
     },
     {
+      "Route": "uploads/profiles/1_20251203072941_e400c4d3-0af1-4deb-8515-50a5c0ecbdef.3ltdp8ztrq.jpeg",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\1_20251203072941_e400c4d3-0af1-4deb-8515-50a5c0ecbdef.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "233133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ByAv1O2fkNwHGF2PD2GbyfrzYFCjUMrpQ5Ikch0k1bs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:29:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3ltdp8ztrq"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/profiles/1_20251203072941_e400c4d3-0af1-4deb-8515-50a5c0ecbdef.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ByAv1O2fkNwHGF2PD2GbyfrzYFCjUMrpQ5Ikch0k1bs="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/profiles/1_20251203072941_e400c4d3-0af1-4deb-8515-50a5c0ecbdef.jpeg",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\1_20251203072941_e400c4d3-0af1-4deb-8515-50a5c0ecbdef.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "233133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ByAv1O2fkNwHGF2PD2GbyfrzYFCjUMrpQ5Ikch0k1bs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:29:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ByAv1O2fkNwHGF2PD2GbyfrzYFCjUMrpQ5Ikch0k1bs="
+        }
+      ]
+    },
+    {
       "Route": "uploads/profiles/2_20251028221559_fdasf.png",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221559_fdasf.png",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221559_fdasf.png",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2809,7 +2933,7 @@
     },
     {
       "Route": "uploads/profiles/2_20251028221559_fdasf.w35ud7a9js.png",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221559_fdasf.png",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221559_fdasf.png",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2854,7 +2978,7 @@
     },
     {
       "Route": "uploads/profiles/2_20251028221614_fdasf.png",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221614_fdasf.png",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221614_fdasf.png",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2891,7 +3015,7 @@
     },
     {
       "Route": "uploads/profiles/2_20251028221614_fdasf.w35ud7a9js.png",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221614_fdasf.png",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221614_fdasf.png",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2936,7 +3060,7 @@
     },
     {
       "Route": "uploads/profiles/2_20251028222457_fdasf.png",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028222457_fdasf.png",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028222457_fdasf.png",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2973,7 +3097,7 @@
     },
     {
       "Route": "uploads/profiles/2_20251028222457_fdasf.w35ud7a9js.png",
-      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028222457_fdasf.png",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028222457_fdasf.png",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3013,6 +3137,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-pAF5l83XrKa+2sbzbt51qm5YzsymwPTkgeUgD8fByXQ="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/profiles/2_20251203073151_Thrive-During-Finals.hg6r2fonnp.png",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251203073151_Thrive-During-Finals.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24704"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"j4g99XNtRPHnZZSZUM6IuP/jOJc1CggufUEU4FGgr84=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:31:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hg6r2fonnp"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/profiles/2_20251203073151_Thrive-During-Finals.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-j4g99XNtRPHnZZSZUM6IuP/jOJc1CggufUEU4FGgr84="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/profiles/2_20251203073151_Thrive-During-Finals.png",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251203073151_Thrive-During-Finals.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24704"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"j4g99XNtRPHnZZSZUM6IuP/jOJc1CggufUEU4FGgr84=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:31:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-j4g99XNtRPHnZZSZUM6IuP/jOJc1CggufUEU4FGgr84="
         }
       ]
     }

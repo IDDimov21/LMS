@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "VMQ5mQ4Ny/4=",
+  "dgSpecHash": "ExJwK7y5SF0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.BLL\\LMS.BLL.csproj",
+  "projectFilePath": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.BLL\\LMS.BLL.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\IDDimov21\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
     "C:\\Users\\IDDimov21\\.nuget\\packages\\microsoft.data.sqlite\\8.0.0\\microsoft.data.sqlite.8.0.0.nupkg.sha512",

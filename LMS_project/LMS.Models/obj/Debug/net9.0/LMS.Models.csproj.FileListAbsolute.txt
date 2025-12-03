@@ -20,3 +20,15 @@ C:\Users\IDDimov21\RiderProjects\project_sqlite_updated\project\LMS.Models\obj\D
 C:\Users\IDDimov21\RiderProjects\project_sqlite_updated\project\LMS.Models\obj\Debug\net9.0\refint\LMS.Models.dll
 C:\Users\IDDimov21\RiderProjects\project_sqlite_updated\project\LMS.Models\obj\Debug\net9.0\LMS.Models.pdb
 C:\Users\IDDimov21\RiderProjects\project_sqlite_updated\project\LMS.Models\obj\Debug\net9.0\ref\LMS.Models.dll
+C:\Users\IDDimov21\RiderProjects\LMS_project\LMS\LMS_project\LMS.Models\bin\Debug\net9.0\LMS.Models.deps.json
+C:\Users\IDDimov21\RiderProjects\LMS_project\LMS\LMS_project\LMS.Models\bin\Debug\net9.0\LMS.Models.dll
+C:\Users\IDDimov21\RiderProjects\LMS_project\LMS\LMS_project\LMS.Models\bin\Debug\net9.0\LMS.Models.pdb
+C:\Users\IDDimov21\RiderProjects\LMS_project\LMS\LMS_project\LMS.Models\obj\Debug\net9.0\LMS.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IDDimov21\RiderProjects\LMS_project\LMS\LMS_project\LMS.Models\obj\Debug\net9.0\LMS.Models.AssemblyInfoInputs.cache
+C:\Users\IDDimov21\RiderProjects\LMS_project\LMS\LMS_project\LMS.Models\obj\Debug\net9.0\LMS.Models.AssemblyInfo.cs
+C:\Users\IDDimov21\RiderProjects\LMS_project\LMS\LMS_project\LMS.Models\obj\Debug\net9.0\LMS.Models.csproj.CoreCompileInputs.cache
+C:\Users\IDDimov21\RiderProjects\LMS_project\LMS\LMS_project\LMS.Models\obj\Debug\net9.0\LMS.Models.sourcelink.json
+C:\Users\IDDimov21\RiderProjects\LMS_project\LMS\LMS_project\LMS.Models\obj\Debug\net9.0\LMS.Models.dll
+C:\Users\IDDimov21\RiderProjects\LMS_project\LMS\LMS_project\LMS.Models\obj\Debug\net9.0\refint\LMS.Models.dll
+C:\Users\IDDimov21\RiderProjects\LMS_project\LMS\LMS_project\LMS.Models\obj\Debug\net9.0\LMS.Models.pdb
+C:\Users\IDDimov21\RiderProjects\LMS_project\LMS\LMS_project\LMS.Models\obj\Debug\net9.0\ref\LMS.Models.dll

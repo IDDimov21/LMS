@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LMS.Models")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6441dfbd3236c46cb53ea855581318dff73d2183")]
 [assembly: System.Reflection.AssemblyProductAttribute("LMS.Models")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LMS.Models")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

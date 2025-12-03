@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.Models\\LMS.Models.csproj",
+      "projectUniqueName": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.Models\\LMS.Models.csproj",
       "projectName": "LMS.Models",
-      "projectPath": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.Models\\LMS.Models.csproj",
+      "projectPath": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.Models\\LMS.Models.csproj",
       "packagesPath": "C:\\Users\\IDDimov21\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.Models\\obj\\",
+      "outputPath": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.Models\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\IDDimov21\\AppData\\Roaming\\NuGet\\NuGet.Config"

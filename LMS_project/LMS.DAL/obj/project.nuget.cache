@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "+Xk78Oie7/U=",
+  "dgSpecHash": "eskqL1qP0LE=",
   "success": true,
-  "projectFilePath": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.DAL\\LMS.DAL.csproj",
+  "projectFilePath": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.DAL\\LMS.DAL.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\IDDimov21\\.nuget\\packages\\microsoft.data.sqlite\\8.0.0\\microsoft.data.sqlite.8.0.0.nupkg.sha512",
     "C:\\Users\\IDDimov21\\.nuget\\packages\\microsoft.data.sqlite.core\\8.0.0\\microsoft.data.sqlite.core.8.0.0.nupkg.sha512",

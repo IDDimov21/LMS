@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.DAL\\LMS.DAL.csproj": {}
+    "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.DAL\\LMS.DAL.csproj": {}
   },
   "projects": {
-    "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.DAL\\LMS.DAL.csproj": {
+    "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.DAL\\LMS.DAL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.DAL\\LMS.DAL.csproj",
+        "projectUniqueName": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.DAL\\LMS.DAL.csproj",
         "projectName": "LMS.DAL",
-        "projectPath": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.DAL\\LMS.DAL.csproj",
+        "projectPath": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.DAL\\LMS.DAL.csproj",
         "packagesPath": "C:\\Users\\IDDimov21\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.DAL\\obj\\",
+        "outputPath": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.DAL\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\IDDimov21\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -26,8 +26,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.Models\\LMS.Models.csproj": {
-                "projectPath": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.Models\\LMS.Models.csproj"
+              "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.Models\\LMS.Models.csproj": {
+                "projectPath": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.Models\\LMS.Models.csproj"
               }
             }
           }
@@ -73,14 +73,14 @@
         }
       }
     },
-    "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.Models\\LMS.Models.csproj": {
+    "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.Models\\LMS.Models.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.Models\\LMS.Models.csproj",
+        "projectUniqueName": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.Models\\LMS.Models.csproj",
         "projectName": "LMS.Models",
-        "projectPath": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.Models\\LMS.Models.csproj",
+        "projectPath": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.Models\\LMS.Models.csproj",
         "packagesPath": "C:\\Users\\IDDimov21\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.Models\\obj\\",
+        "outputPath": "C:\\Users\\IDDimov21\\RiderProjects\\LMS_project\\LMS\\LMS_project\\LMS.Models\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\IDDimov21\\AppData\\Roaming\\NuGet\\NuGet.Config"

@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Ivan",
+    "email": "ivan.drdimov@gmail.com",
+    "role": 1,
+    "passwordHash": "$2a$11$sQImkhLG3zEEro67cZojT.2d0u1PzpNOoGZ/IW0ZB8nK7gQANfd6K",
+    "createdAt": "2025-10-28T20:58:43.5491451Z",
+    "isActive": true,
+    "profilePicturePath": "/uploads/profiles/1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Jivko",
+    "email": "jivko@gmail.com",
+    "role": 0,
+    "passwordHash": "$2a$11$ymQxkfkRp.M.x7BNxyTkjOlpokIaXOcv8cAphhmDFP5AtWJMdI20K",
+    "createdAt": "2025-10-28T21:00:35.0251239Z",
+    "isActive": true,
+    "profilePicturePath": "/uploads/profiles/2_20251028222457_fdasf.png"
+  }
+]

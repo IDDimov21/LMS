@@ -1,0 +1,222 @@
+@model ChatViewModel
+@{
+    ViewData["Title"] = $"Chat with {Model.OtherUserName}";
+    var currentUserId = ViewBag.CurrentUserId ?? 0;
+}
+
+<!-- Header -->
+<div class="content-header">
+    <div>
+        <h1 class="page-title">@Model.OtherUserName</h1>
+        <p style="color: #6c757d; margin: 5px 0 0 0;">@Model.OtherUserEmail</p>
+    </div>
+    <div class="user-info">
+        <a href="@Url.Action("Index", "Chat")" class="btn-outline">
+            <i class="fas fa-arrow-left"></i> Back to Chats
+        </a>
+    </div>
+</div>
+
+<div style="display: flex; flex-direction: column; height: calc(100vh - 200px);">
+    <!-- Chat Messages Area -->
+    <div id="messagesContainer" style="flex: 1; background: white; border-radius: 8px; padding: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); overflow-y: auto; margin-bottom: 20px;">
+        <div id="messagesList">
+            @foreach (var message in Model.Messages)
+            {
+                <div class="message @(message.IsFromCurrentUser ? "message-sent" : "message-received")" style="margin-bottom: 15px;">
+                    <div style="display: flex; align-items: flex-start; @(message.IsFromCurrentUser ? "justify-content: flex-end;" : "justify-content: flex-start;")">
+                        @if (!message.IsFromCurrentUser)
+                        {
+                            @if (!string.IsNullOrEmpty(message.SenderProfilePicture))
+                            {
+                                <img src="@message.SenderProfilePicture" alt="@message.SenderName" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; margin-right: 10px; border: 2px solid #e1e5e9;">
+                            }
+                            else
+                            {
+                                <div style="width: 35px; height: 35px; background: linear-gradient(135deg, #00bcd4, #26c6da); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 10px;">
+                                    <i class="fas fa-user" style="color: white; font-size: 0.9rem;"></i>
+                                </div>
+                            }
+                        }
+                        <div style="@(message.IsFromCurrentUser ? "background: #00bcd4; color: white;" : "background: #f1f3f4; color: #2c3e50;") padding: 12px 16px; border-radius: 18px; max-width: 70%; word-wrap: break-word;">
+                            <div style="font-size: 0.9rem; line-height: 1.4;">@message.Content</div>
+                            <div style="font-size: 0.7rem; opacity: 0.7; margin-top: 5px;">
+                                @message.SentAt.ToString("HH:mm")
+                            </div>
+                        </div>
+                        @if (message.IsFromCurrentUser)
+                        {
+                            @if (!string.IsNullOrEmpty(message.SenderProfilePicture))
+                            {
+                                <img src="@message.SenderProfilePicture" alt="@message.SenderName" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; margin-left: 10px; border: 2px solid #e1e5e9;">
+                            }
+                            else
+                            {
+                                <div style="width: 35px; height: 35px; background: linear-gradient(135deg, #00bcd4, #26c6da); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-left: 10px;">
+                                    <i class="fas fa-user" style="color: white; font-size: 0.9rem;"></i>
+                                </div>
+                            }
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+    
+    <!-- Message Input Area -->
+    <div style="background: white; border-radius: 8px; padding: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+        <form id="messageForm" style="display: flex; gap: 10px;">
+            <input type="text" id="messageInput" placeholder="Type your message..." 
+                   style="flex: 1; padding: 12px 16px; border: 2px solid #e1e5e9; border-radius: 25px; font-size: 1rem; outline: none;"
+                   onkeypress="handleKeyPress(event)">
+            <button type="submit" style="padding: 12px 20px; background: #00bcd4; color: white; border: none; border-radius: 25px; cursor: pointer;">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </form>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/7.0.0/signalr.min.js"></script>
+<script>
+    const connection = new signalR.HubConnectionBuilder()
+        .withUrl("/chatHub")
+        .build();
+
+    connection.start().then(function () {
+        console.log("SignalR Connected");
+        // Join the chat room
+        connection.invoke("JoinChat", @Model.Id);
+    }).catch(function (err) {
+        console.error("SignalR Connection Error: ", err);
+    });
+
+    // Listen for new messages
+    connection.on("ReceiveMessage", function (messageData) {
+        addMessageToChat(messageData);
+    });
+
+    function addMessageToChat(messageData) {
+        const messagesList = document.getElementById('messagesList');
+        const isFromCurrentUser = messageData.senderId === @currentUserId;
+        
+        const messageDiv = document.createElement('div');
+        messageDiv.className = `message ${isFromCurrentUser ? 'message-sent' : 'message-received'}`;
+        messageDiv.style.marginBottom = '15px';
+        
+        const profilePictureHtml = messageData.senderProfilePicture 
+            ? `<img src="${messageData.senderProfilePicture}" alt="${messageData.senderName}" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; margin-right: 10px; border: 2px solid #e1e5e9;">`
+            : `<div style="width: 35px; height: 35px; background: linear-gradient(135deg, #00bcd4, #26c6da); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 10px;">
+                 <i class="fas fa-user" style="color: white; font-size: 0.9rem;"></i>
+               </div>`;
+        
+        const messageContentHtml = isFromCurrentUser 
+            ? `<div style="display: flex; align-items: flex-start; justify-content: flex-end;">
+                 <div style="background: #00bcd4; color: white; padding: 12px 16px; border-radius: 18px; max-width: 70%; word-wrap: break-word;">
+                     <div style="font-size: 0.9rem; line-height: 1.4;">${messageData.content}</div>
+                     <div style="font-size: 0.7rem; opacity: 0.7; margin-top: 5px;">
+                         ${new Date(messageData.sentAt).toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' })}
+                     </div>
+                 </div>
+                 ${profilePictureHtml}
+               </div>`
+            : `<div style="display: flex; align-items: flex-start; justify-content: flex-start;">
+                 ${profilePictureHtml}
+                 <div style="background: #f1f3f4; color: #2c3e50; padding: 12px 16px; border-radius: 18px; max-width: 70%; word-wrap: break-word;">
+                     <div style="font-size: 0.9rem; line-height: 1.4;">${messageData.content}</div>
+                     <div style="font-size: 0.7rem; opacity: 0.7; margin-top: 5px;">
+                         ${new Date(messageData.sentAt).toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' })}
+                     </div>
+                 </div>
+               </div>`;
+        
+        messageDiv.innerHTML = messageContentHtml;
+        messagesList.appendChild(messageDiv);
+        
+        // Scroll to bottom
+        const messagesContainer = document.getElementById('messagesContainer');
+        messagesContainer.scrollTop = messagesContainer.scrollHeight;
+    }
+
+    function handleKeyPress(event) {
+        if (event.key === 'Enter') {
+            event.preventDefault();
+            sendMessage();
+        }
+    }
+
+    function sendMessage() {
+        const messageInput = document.getElementById('messageInput');
+        const content = messageInput.value.trim();
+        
+        if (content === '') return;
+        
+        fetch('/Chat/SendMessage', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/x-www-form-urlencoded',
+            },
+            body: `chatId=${@Model.Id}&content=${encodeURIComponent(content)}`
+        })
+        .then(response => response.json())
+        .then(data => {
+            if (data.success) {
+                messageInput.value = '';
+            } else {
+                alert('Error sending message: ' + data.message);
+            }
+        })
+        .catch(error => {
+            console.error('Error:', error);
+            alert('Error sending message');
+        });
+    }
+
+    // Message form submission
+    document.getElementById('messageForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        sendMessage();
+    });
+
+    // Auto-scroll to bottom on page load
+    window.addEventListener('load', function() {
+        const messagesContainer = document.getElementById('messagesContainer');
+        messagesContainer.scrollTop = messagesContainer.scrollHeight;
+    });
+
+    // Clean up when leaving the page
+    window.addEventListener('beforeunload', function() {
+        connection.invoke("LeaveChat", @Model.Id);
+    });
+</script>
+
+<style>
+    .message-sent {
+        text-align: right;
+    }
+    
+    .message-received {
+        text-align: left;
+    }
+    
+    #messageInput:focus {
+        border-color: #00bcd4;
+    }
+    
+    #messagesContainer::-webkit-scrollbar {
+        width: 6px;
+    }
+    
+    #messagesContainer::-webkit-scrollbar-track {
+        background: #f1f1f1;
+        border-radius: 3px;
+    }
+    
+    #messagesContainer::-webkit-scrollbar-thumb {
+        background: #c1c1c1;
+        border-radius: 3px;
+    }
+    
+    #messagesContainer::-webkit-scrollbar-thumb:hover {
+        background: #a8a8a8;
+    }
+</style>

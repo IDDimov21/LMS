@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "chatId": 1,
+    "senderId": 1,
+    "content": "op kvo staa",
+    "sentAt": "2025-10-28T22:48:04.7449917Z",
+    "isRead": true,
+    "type": 0,
+    "chat": null,
+    "sender": null
+  },
+  {
+    "id": 2,
+    "chatId": 1,
+    "senderId": 2,
+    "content": "nishto bratle ti kak si",
+    "sentAt": "2025-10-28T22:57:11.0731245Z",
+    "isRead": true,
+    "type": 0,
+    "chat": null,
+    "sender": null
+  },
+  {
+    "id": 3,
+    "chatId": 1,
+    "senderId": 1,
+    "content": "\u270Cmazna batio",
+    "sentAt": "2025-10-28T22:57:29.6144657Z",
+    "isRead": true,
+    "type": 0,
+    "chat": null,
+    "sender": null
+  }
+]

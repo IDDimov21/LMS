@@ -1,0 +1,234 @@
+@model ViewSubmissionsViewModel
+@{
+    ViewData["Title"] = "Assignment Submissions";
+}
+
+<div class="content-header">
+    <div>
+        <h1 class="page-title">@Model.Assignment.Title</h1>
+        <p style="color: #6c757d; margin: 5px 0 0 0;">Student Submissions</p>
+    </div>
+    <div class="user-info">
+        <a href="@Url.Action("CourseDetails", "TeacherDashboard", new { id = Model.Assignment.CourseId })" class="btn-outline">
+            <i class="fas fa-arrow-left"></i> Back to Course
+        </a>
+    </div>
+</div>
+
+<!-- Assignment Details -->
+<div style="background: white; border-radius: 8px; padding: 25px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 25px;">
+    <h3 style="color: #2c3e50; margin-bottom: 15px;">
+        <i class="fas fa-tasks" style="margin-right: 10px; color: #00bcd4;"></i>
+        Assignment Details
+    </h3>
+    <div style="margin-bottom: 15px;">
+        <strong style="color: #2c3e50;">Description:</strong>
+        <p style="color: #6c757d; margin-top: 5px; line-height: 1.6;">@Model.Assignment.Description</p>
+    </div>
+    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px;">
+        <div>
+            <strong style="color: #2c3e50;">Due Date:</strong>
+            <p style="color: #6c757d; margin-top: 5px;">
+                <i class="fas fa-calendar-alt" style="margin-right: 5px;"></i>
+                @Model.Assignment.DueDate.ToString("MMM dd, yyyy 'at' h:mm tt")
+            </p>
+        </div>
+        <div>
+            <strong style="color: #2c3e50;">Maximum Points:</strong>
+            <p style="color: #6c757d; margin-top: 5px;">
+                <i class="fas fa-star" style="margin-right: 5px;"></i>
+                @Model.Assignment.MaxPoints points
+            </p>
+        </div>
+        <div>
+            <strong style="color: #2c3e50;">Submissions:</strong>
+            <p style="color: #6c757d; margin-top: 5px;">
+                <i class="fas fa-users" style="margin-right: 5px;"></i>
+                @Model.Submissions.Count
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- Submissions List -->
+<div style="background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+    @if (!Model.Submissions.Any())
+    {
+        <div style="padding: 40px; text-align: center;">
+            <i class="fas fa-inbox" style="font-size: 3rem; color: #dee2e6; margin-bottom: 20px;"></i>
+            <h4 style="color: #6c757d; margin-bottom: 15px;">No Submissions Yet</h4>
+            <p style="color: #6c757d;">Students haven't submitted their work for this assignment yet.</p>
+        </div>
+    }
+    else
+    {
+        <div style="padding: 20px;">
+            @foreach (var submission in Model.Submissions)
+            {
+                var isLate = submission.SubmittedAt > Model.Assignment.DueDate;
+                var gradePercentage = submission.Points.HasValue ? (submission.Points.Value * 100.0 / Model.Assignment.MaxPoints) : 0;
+                
+                <div style="padding: 20px; border-bottom: 1px solid #f1f3f4; transition: background-color 0.3s ease;">
+                    <div style="display: flex; justify-content: between; align-items: start; margin-bottom: 15px;">
+                        <div style="flex: 1;">
+                            <h5 style="color: #2c3e50; margin-bottom: 5px; font-weight: 600;">
+                                Student #@submission.StudentId
+                            </h5>
+                            <div style="display: flex; gap: 20px; font-size: 0.9rem; color: #6c757d;">
+                                <span>
+                                    <i class="fas fa-clock"></i> 
+                                    Submitted: @submission.SubmittedAt.ToString("MMM dd, yyyy 'at' h:mm tt")
+                                </span>
+                                @if (isLate)
+                                {
+                                    <span style="color: #dc3545;">
+                                        <i class="fas fa-exclamation-triangle"></i> Late Submission
+                                    </span>
+                                }
+                            </div>
+                        </div>
+                        @if (submission.Points.HasValue)
+                        {
+                            <div style="text-align: right;">
+                                <div style="font-size: 1.2rem; font-weight: 700; color: #4caf50;">
+                                    @submission.Points/@Model.Assignment.MaxPoints
+                                </div>
+                                <div style="font-size: 0.9rem; color: #6c757d;">
+                                    @gradePercentage.ToString("F1")%
+                                </div>
+                            </div>
+                        }
+                        else
+                        {
+                            <div style="text-align: right;">
+                                <span style="background: #f8f9fa; color: #6c757d; padding: 5px 10px; border-radius: 12px; font-size: 0.9rem;">
+                                    Not Graded
+                                </span>
+                            </div>
+                        }
+                    </div>
+                    
+                    <div style="margin-bottom: 15px;">
+                        <strong style="color: #2c3e50;">Submission Content:</strong>
+                        <div style="background: #f8f9fa; padding: 15px; border-radius: 5px; margin-top: 5px; border-left: 3px solid #00bcd4;">
+                            <p style="color: #2c3e50; margin: 0; line-height: 1.6;">@submission.Content</p>
+                        </div>
+                    </div>
+                    
+                    @if (!string.IsNullOrEmpty(submission.FilePath))
+                    {
+                        <div style="margin-bottom: 15px;">
+                            <strong style="color: #2c3e50;">Attached File:</strong>
+                            <div style="margin-top: 5px;">
+                                <a href="@submission.FilePath" target="_blank" style="color: #00bcd4; text-decoration: none;">
+                                    <i class="fas fa-file-download"></i> Download File
+                                </a>
+                            </div>
+                        </div>
+                    }
+                    
+                    @if (!string.IsNullOrEmpty(submission.Feedback))
+                    {
+                        <div style="margin-bottom: 15px;">
+                            <strong style="color: #2c3e50;">Feedback:</strong>
+                            <div style="background: #e3f2fd; padding: 15px; border-radius: 5px; margin-top: 5px; border-left: 3px solid #00bcd4;">
+                                <p style="color: #2c3e50; margin: 0; line-height: 1.6;">@submission.Feedback</p>
+                            </div>
+                        </div>
+                    }
+                    
+                    <div style="display: flex; gap: 10px; justify-content: flex-end;">
+                        @if (!submission.Points.HasValue)
+                        {
+                            <button onclick="openGradeModal(@submission.Id)" class="btn-primary" style="padding: 8px 16px;">
+                                <i class="fas fa-star"></i> Grade
+                            </button>
+                        }
+                        else
+                        {
+                            <button onclick="openGradeModal(@submission.Id)" class="btn-outline" style="padding: 8px 16px;">
+                                <i class="fas fa-edit"></i> Update Grade
+                            </button>
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>
+
+<!-- Grade Modal -->
+<div id="gradeModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 1000;">
+    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: white; padding: 30px; border-radius: 8px; width: 90%; max-width: 500px;">
+        <h3 style="color: #2c3e50; margin-bottom: 20px;">Grade Submission</h3>
+        <form id="gradeForm">
+            <input type="hidden" id="submissionId" />
+            <div style="margin-bottom: 20px;">
+                <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #2c3e50;">Points (out of @Model.Assignment.MaxPoints)</label>
+                <input type="number" id="points" min="0" max="@Model.Assignment.MaxPoints" 
+                       style="width: 100%; padding: 10px; border: 2px solid #e1e5e9; border-radius: 5px;" />
+            </div>
+            <div style="margin-bottom: 20px;">
+                <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #2c3e50;">Feedback (Optional)</label>
+                <textarea id="feedback" rows="4" 
+                          style="width: 100%; padding: 10px; border: 2px solid #e1e5e9; border-radius: 5px; resize: vertical;"
+                          placeholder="Provide feedback for the student..."></textarea>
+            </div>
+            <div style="display: flex; gap: 10px; justify-content: flex-end;">
+                <button type="button" onclick="closeGradeModal()" 
+                        style="padding: 10px 20px; background: #6c757d; color: white; border: none; border-radius: 5px;">
+                    Cancel
+                </button>
+                <button type="submit" 
+                        style="padding: 10px 20px; background: #00bcd4; color: white; border: none; border-radius: 5px;">
+                    Save Grade
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    function openGradeModal(submissionId) {
+        document.getElementById('submissionId').value = submissionId;
+        document.getElementById('gradeModal').style.display = 'block';
+    }
+
+    function closeGradeModal() {
+        document.getElementById('gradeModal').style.display = 'none';
+        document.getElementById('gradeForm').reset();
+    }
+
+    document.getElementById('gradeForm').addEventListener('submit', async function(e) {
+        e.preventDefault();
+        
+        const submissionId = document.getElementById('submissionId').value;
+        const points = document.getElementById('points').value;
+        const feedback = document.getElementById('feedback').value;
+        
+        try {
+            const response = await fetch('@Url.Action("GradeSubmission", "TeacherDashboard")', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded',
+                },
+                body: `submissionId=${submissionId}&points=${points}&feedback=${encodeURIComponent(feedback)}`
+            });
+            
+            if (response.ok) {
+                location.reload();
+            } else {
+                alert('Error grading submission');
+            }
+        } catch (error) {
+            alert('Error grading submission');
+        }
+    });
+
+    // Close modal when clicking outside
+    document.getElementById('gradeModal').addEventListener('click', function(e) {
+        if (e.target === this) {
+            closeGradeModal();
+        }
+    });
+</script>

@@ -1,0 +1,743 @@
+{
+  "Version": 1,
+  "Hash": "fbVE8KdLz4AF5GVHhjYY+l71u0ndI+phUJa3DDaC424=",
+  "Source": "LMS.PLL",
+  "BasePath": "_content/LMS.PLL",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "LMS.PLL\\wwwroot",
+      "Source": "LMS.PLL",
+      "ContentRoot": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\css\\site.css",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "grav12itif",
+      "Integrity": "PJEPJCkSOTUyvzgqzPlgH2imIMJORHn1CDX99m1U0+8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\js\\site.js",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "js/site#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7m23mmqjst",
+      "Integrity": "AYK5qVcAbQWIolaO4ueSvR9zavp9v6WnXn0xjAWpam4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\site.js"
+    },
+    {
+      "Identity": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "lib/bootstrap/dist/css/bootstrap.min#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hfj8g4id1n",
+      "Integrity": "o+vv26iqiITiPD7GqMJdLa8hSUoaME0c0ii+BQOmiko=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Identity": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "1iju49pxjl",
+      "Integrity": "xymO5g2pMvXP/bUZpP4LTt3IrDQ/41qfiQKPU60OWhA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Identity": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2t9attl33k",
+      "Integrity": "2s5yXvhaDS+7McN3WfLLe+IzFGSQVPSxzNXGmHcQfqE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Identity": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "lib/jquery-validation/dist/jquery.validate.min#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "frn32bbx1y",
+      "Integrity": "9SZgBqbzH8KSoFco6yCM5rpBtZSC+UzjFrtOYPYTAFU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Identity": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "lib/jquery/dist/jquery.min#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "6t9nxjw50e",
+      "Integrity": "ar5J45SCacQBdmGruTqj0IjC+Bpx0S9xqqtVYkp4SEc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.js"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/site.css",
+      "AssetFile": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9389"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PJEPJCkSOTUyvzgqzPlgH2imIMJORHn1CDX99m1U0+8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Oct 2025 18:36:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PJEPJCkSOTUyvzgqzPlgH2imIMJORHn1CDX99m1U0+8="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.grav12itif.css",
+      "AssetFile": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9389"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PJEPJCkSOTUyvzgqzPlgH2imIMJORHn1CDX99m1U0+8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Oct 2025 18:36:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "grav12itif"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PJEPJCkSOTUyvzgqzPlgH2imIMJORHn1CDX99m1U0+8="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.7m23mmqjst.js",
+      "AssetFile": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\js\\site.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "222"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AYK5qVcAbQWIolaO4ueSvR9zavp9v6WnXn0xjAWpam4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Oct 2025 18:36:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7m23mmqjst"
+        },
+        {
+          "Name": "label",
+          "Value": "js/site.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-AYK5qVcAbQWIolaO4ueSvR9zavp9v6WnXn0xjAWpam4="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.js",
+      "AssetFile": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\js\\site.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "222"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AYK5qVcAbQWIolaO4ueSvR9zavp9v6WnXn0xjAWpam4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Oct 2025 18:36:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-AYK5qVcAbQWIolaO4ueSvR9zavp9v6WnXn0xjAWpam4="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/css/bootstrap.min.css",
+      "AssetFile": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "170"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"o+vv26iqiITiPD7GqMJdLa8hSUoaME0c0ii+BQOmiko=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Oct 2025 18:36:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-o+vv26iqiITiPD7GqMJdLa8hSUoaME0c0ii+BQOmiko="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/css/bootstrap.min.hfj8g4id1n.css",
+      "AssetFile": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "170"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"o+vv26iqiITiPD7GqMJdLa8hSUoaME0c0ii+BQOmiko=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Oct 2025 18:36:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hfj8g4id1n"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/dist/css/bootstrap.min.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-o+vv26iqiITiPD7GqMJdLa8hSUoaME0c0ii+BQOmiko="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.1iju49pxjl.js",
+      "AssetFile": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "168"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xymO5g2pMvXP/bUZpP4LTt3IrDQ/41qfiQKPU60OWhA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Oct 2025 18:36:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1iju49pxjl"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/dist/js/bootstrap.bundle.min.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xymO5g2pMvXP/bUZpP4LTt3IrDQ/41qfiQKPU60OWhA="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.js",
+      "AssetFile": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "168"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xymO5g2pMvXP/bUZpP4LTt3IrDQ/41qfiQKPU60OWhA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Oct 2025 18:36:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xymO5g2pMvXP/bUZpP4LTt3IrDQ/41qfiQKPU60OWhA="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.2t9attl33k.js",
+      "AssetFile": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "200"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2s5yXvhaDS+7McN3WfLLe+IzFGSQVPSxzNXGmHcQfqE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Oct 2025 18:36:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2t9attl33k"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-2s5yXvhaDS+7McN3WfLLe+IzFGSQVPSxzNXGmHcQfqE="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js",
+      "AssetFile": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "200"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2s5yXvhaDS+7McN3WfLLe+IzFGSQVPSxzNXGmHcQfqE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Oct 2025 18:36:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-2s5yXvhaDS+7McN3WfLLe+IzFGSQVPSxzNXGmHcQfqE="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery-validation/dist/jquery.validate.min.frn32bbx1y.js",
+      "AssetFile": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "176"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9SZgBqbzH8KSoFco6yCM5rpBtZSC+UzjFrtOYPYTAFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Oct 2025 18:36:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "frn32bbx1y"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/jquery-validation/dist/jquery.validate.min.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9SZgBqbzH8KSoFco6yCM5rpBtZSC+UzjFrtOYPYTAFU="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery-validation/dist/jquery.validate.min.js",
+      "AssetFile": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "176"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9SZgBqbzH8KSoFco6yCM5rpBtZSC+UzjFrtOYPYTAFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Oct 2025 18:36:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9SZgBqbzH8KSoFco6yCM5rpBtZSC+UzjFrtOYPYTAFU="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery/dist/jquery.min.6t9nxjw50e.js",
+      "AssetFile": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "167"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ar5J45SCacQBdmGruTqj0IjC+Bpx0S9xqqtVYkp4SEc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Oct 2025 18:36:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6t9nxjw50e"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/jquery/dist/jquery.min.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ar5J45SCacQBdmGruTqj0IjC+Bpx0S9xqqtVYkp4SEc="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery/dist/jquery.min.js",
+      "AssetFile": "C:\\Users\\gamin\\Downloads\\project-bolt-sb1-cyrr3t2t\\project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "167"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ar5J45SCacQBdmGruTqj0IjC+Bpx0S9xqqtVYkp4SEc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Oct 2025 18:36:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ar5J45SCacQBdmGruTqj0IjC+Bpx0S9xqqtVYkp4SEc="
+        }
+      ]
+    }
+  ]
+}

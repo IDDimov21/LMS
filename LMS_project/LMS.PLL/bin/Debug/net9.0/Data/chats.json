@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "user1Id": 1,
+    "user2Id": 2,
+    "createdAt": "2025-10-28T22:44:58.182436Z",
+    "lastMessageAt": "2025-10-28T22:57:29.6293139Z",
+    "isActive": true,
+    "user1": null,
+    "user2": null,
+    "messages": []
+  }
+]

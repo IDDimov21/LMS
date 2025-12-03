@@ -1,0 +1,77 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.jpg",
+      "PackagePath": "staticwebassets\\uploads\\1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.jpg"
+    },
+    {
+      "Id": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\2_1_20251028211922_553329645_875938414875236_687263953861341063_n.jpg",
+      "PackagePath": "staticwebassets\\uploads\\2_1_20251028211922_553329645_875938414875236_687263953861341063_n.jpg"
+    },
+    {
+      "Id": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "PackagePath": "staticwebassets\\uploads\\profiles\\1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "Id": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221559_fdasf.png",
+      "PackagePath": "staticwebassets\\uploads\\profiles\\2_20251028221559_fdasf.png"
+    },
+    {
+      "Id": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221614_fdasf.png",
+      "PackagePath": "staticwebassets\\uploads\\profiles\\2_20251028221614_fdasf.png"
+    },
+    {
+      "Id": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028222457_fdasf.png",
+      "PackagePath": "staticwebassets\\uploads\\profiles\\2_20251028222457_fdasf.png"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.LMS.PLL.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.LMS.PLL.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.LMS.PLL.props",
+      "PackagePath": "build\\LMS.PLL.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.LMS.PLL.props",
+      "PackagePath": "buildMultiTargeting\\LMS.PLL.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.LMS.PLL.props",
+      "PackagePath": "buildTransitive\\LMS.PLL.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

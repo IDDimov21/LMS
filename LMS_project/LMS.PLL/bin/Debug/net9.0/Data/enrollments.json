@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "userId": 2,
+    "courseId": 1,
+    "joinDate": "2025-10-28T21:01:01.5070269Z",
+    "grade": 90,
+    "isActive": true,
+    "isApproved": true
+  }
+]

@@ -1,0 +1,15 @@
+C:\Users\gamin\Downloads\project-bolt-sb1-cyrr3t2t\project\LMS.DAL\bin\Debug\net8.0\LMS.DAL.deps.json
+C:\Users\gamin\Downloads\project-bolt-sb1-cyrr3t2t\project\LMS.DAL\bin\Debug\net8.0\LMS.DAL.dll
+C:\Users\gamin\Downloads\project-bolt-sb1-cyrr3t2t\project\LMS.DAL\bin\Debug\net8.0\LMS.DAL.pdb
+C:\Users\gamin\Downloads\project-bolt-sb1-cyrr3t2t\project\LMS.DAL\bin\Debug\net8.0\LMS.Models.dll
+C:\Users\gamin\Downloads\project-bolt-sb1-cyrr3t2t\project\LMS.DAL\bin\Debug\net8.0\LMS.Models.pdb
+C:\Users\gamin\Downloads\project-bolt-sb1-cyrr3t2t\project\LMS.DAL\obj\Debug\net8.0\LMS.DAL.csproj.AssemblyReference.cache
+C:\Users\gamin\Downloads\project-bolt-sb1-cyrr3t2t\project\LMS.DAL\obj\Debug\net8.0\LMS.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gamin\Downloads\project-bolt-sb1-cyrr3t2t\project\LMS.DAL\obj\Debug\net8.0\LMS.DAL.AssemblyInfoInputs.cache
+C:\Users\gamin\Downloads\project-bolt-sb1-cyrr3t2t\project\LMS.DAL\obj\Debug\net8.0\LMS.DAL.AssemblyInfo.cs
+C:\Users\gamin\Downloads\project-bolt-sb1-cyrr3t2t\project\LMS.DAL\obj\Debug\net8.0\LMS.DAL.csproj.CoreCompileInputs.cache
+C:\Users\gamin\Downloads\project-bolt-sb1-cyrr3t2t\project\LMS.DAL\obj\Debug\net8.0\LMS.DAL.csproj.Up2Date
+C:\Users\gamin\Downloads\project-bolt-sb1-cyrr3t2t\project\LMS.DAL\obj\Debug\net8.0\LMS.DAL.dll
+C:\Users\gamin\Downloads\project-bolt-sb1-cyrr3t2t\project\LMS.DAL\obj\Debug\net8.0\refint\LMS.DAL.dll
+C:\Users\gamin\Downloads\project-bolt-sb1-cyrr3t2t\project\LMS.DAL\obj\Debug\net8.0\LMS.DAL.pdb
+C:\Users\gamin\Downloads\project-bolt-sb1-cyrr3t2t\project\LMS.DAL\obj\Debug\net8.0\ref\LMS.DAL.dll

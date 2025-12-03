@@ -1,0 +1,482 @@
+@model RegisterViewModel
+@{
+    ViewData["Title"] = "Register";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register - LMS</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #3b82f6 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        /* Background Pattern */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                linear-gradient(45deg, rgba(255,255,255,0.1) 25%, transparent 25%),
+                linear-gradient(-45deg, rgba(255,255,255,0.1) 25%, transparent 25%),
+                linear-gradient(45deg, transparent 75%, rgba(255,255,255,0.1) 75%),
+                linear-gradient(-45deg, transparent 75%, rgba(255,255,255,0.1) 75%);
+            background-size: 20px 20px;
+            background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+            opacity: 0.3;
+        }
+        
+        .logo {
+            position: absolute;
+            top: 30px;
+            left: 30px;
+            display: flex;
+            align-items: center;
+            z-index: 10;
+        }
+        
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 12px;
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+        }
+        
+        .logo-icon i {
+            color: white;
+            font-size: 1.2rem;
+        }
+        
+        .logo-text {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        
+        .auth-container {
+            position: relative;
+            z-index: 5;
+            width: 100%;
+            max-width: 1200px;
+            padding: 20px;
+        }
+        
+        .profile-picture {
+            position: relative;
+            margin-bottom: -30px;
+            z-index: 10;
+            display: flex;
+            justify-content: center;
+        }
+        
+        .profile-picture-circle {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 4px solid white;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        }
+        
+        .profile-picture-circle i {
+            color: white;
+            font-size: 2rem;
+        }
+        
+        .auth-card {
+            background: white;
+            border-radius: 24px;
+            padding: 80px 100px 70px;
+            box-shadow: 0 25px 80px rgba(0,0,0,0.15);
+            position: relative;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .auth-tabs {
+            display: flex;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #f1f5f9;
+        }
+        
+        .auth-tab {
+            flex: 1;
+            padding: 15px 0;
+            text-align: center;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: #64748b;
+            cursor: pointer;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .auth-tab.active {
+            color: #3b82f6;
+        }
+        
+        .auth-tab.active::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #3b82f6, #1d4ed8);
+            border-radius: 2px;
+        }
+        
+        .form-group {
+            margin-bottom: 35px;
+        }
+        
+        .form-label {
+            display: block;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #374151;
+            margin-bottom: 15px;
+            letter-spacing: 0.3px;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 22px 28px;
+            border: 2px solid #e5e7eb;
+            border-radius: 18px;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            background: #f9fafb;
+            font-weight: 500;
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: #3b82f6;
+            background: white;
+            box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+            transform: translateY(-1px);
+        }
+        
+        .form-control::placeholder {
+            color: #9ca3af;
+            font-weight: 400;
+        }
+        
+        .role-selection {
+            margin-bottom: 25px;
+        }
+        
+        .role-options {
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+        }
+        
+        .role-option {
+            flex: 1;
+            padding: 15px;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: #f8fafc;
+        }
+        
+        .role-option:hover {
+            border-color: #3b82f6;
+            background: white;
+        }
+        
+        .role-option.selected {
+            border-color: #3b82f6;
+            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+            color: white;
+        }
+        
+        .role-option i {
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+            display: block;
+        }
+        
+        .role-option input[type="radio"] {
+            display: none;
+        }
+        
+        .btn-submit {
+            width: 100%;
+            padding: 25px;
+            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+            color: white;
+            border: none;
+            border-radius: 18px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(59, 130, 246, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-submit:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(59, 130, 246, 0.4);
+            background: linear-gradient(135deg, #2563eb, #1e40af);
+        }
+        
+        .btn-submit:active {
+            transform: translateY(-1px);
+        }
+        
+        .auth-footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid #f1f5f9;
+        }
+        
+        .auth-footer p {
+            color: #64748b;
+            margin-bottom: 15px;
+        }
+        
+        .btn-outline {
+            display: inline-block;
+            padding: 12px 30px;
+            border: 2px solid #3b82f6;
+            color: #3b82f6;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-outline:hover {
+            background: #3b82f6;
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        .text-danger {
+            color: #dc2626;
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+        
+        @@media (max-width: 1024px) {
+            .auth-container {
+                max-width: 90%;
+                padding: 15px;
+            }
+            
+            .auth-card {
+                padding: 60px 70px 50px;
+                max-width: 700px;
+            }
+        }
+        
+        @@media (max-width: 768px) {
+            .auth-container {
+                max-width: 95%;
+                padding: 15px;
+            }
+            
+            .auth-card {
+                padding: 50px 40px 40px;
+                border-radius: 20px;
+                max-width: 100%;
+            }
+            
+            .logo {
+                top: 20px;
+                left: 20px;
+            }
+            
+            .logo-text {
+                font-size: 1.2rem;
+            }
+            
+            .form-control {
+                padding: 18px 22px;
+                font-size: 1.1rem;
+            }
+            
+            .btn-submit {
+                padding: 20px;
+                font-size: 1.2rem;
+            }
+        }
+        
+        @@media (max-width: 480px) {
+            .auth-card {
+                padding: 30px 20px;
+                margin: 10px;
+            }
+            
+            .profile-picture-circle {
+                width: 60px;
+                height: 60px;
+            }
+            
+            .profile-picture-circle i {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Logo -->
+    <div class="logo">
+        <div class="logo-icon">
+            <i class="fas fa-graduation-cap"></i>
+        </div>
+        <div class="logo-text">LMS</div>
+    </div>
+
+    <div class="auth-container">
+        <!-- Profile Picture Placeholder -->
+        <div class="profile-picture">
+            <div class="profile-picture-circle">
+                <i class="fas fa-user"></i>
+            </div>
+        </div>
+        
+        <!-- Auth Card -->
+        <div class="auth-card">
+            <!-- Tabs -->
+            <div class="auth-tabs">
+                <div class="auth-tab" onclick="switchTab('login')">Login</div>
+                <div class="auth-tab active" onclick="switchTab('register')">Sign Up</div>
+            </div>
+            
+            <!-- Register Form -->
+            <div id="registerForm">
+                <form asp-action="Register" method="post">
+                    <div asp-validation-summary="All" class="text-danger" style="display: none;"></div>
+                    
+                    <div class="form-group">
+                        <label asp-for="Name" class="form-label">Full Name</label>
+                        <input asp-for="Name" class="form-control" placeholder="Enter your full name" />
+                        <span asp-validation-for="Name" class="text-danger"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label asp-for="Email" class="form-label">Email</label>
+                        <input asp-for="Email" class="form-control" placeholder="Enter your email" />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label asp-for="Password" class="form-label">Password</label>
+                        <input asp-for="Password" class="form-control" placeholder="Enter your password" />
+                        <span asp-validation-for="Password" class="text-danger"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label asp-for="ConfirmPassword" class="form-label">Confirm Password</label>
+                        <input asp-for="ConfirmPassword" class="form-control" placeholder="Confirm your password" />
+                        <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+                    </div>
+                    
+                    <!-- Role Selection -->
+                    <div class="role-selection">
+                        <label asp-for="Role" class="form-label">Choose Your Role</label>
+                        <div class="role-options">
+                            <div class="role-option" onclick="selectRole('Student')">
+                                <i class="fas fa-user-graduate"></i>
+                                <div>Student</div>
+                                <input type="radio" asp-for="Role" value="Student" />
+                            </div>
+                            <div class="role-option" onclick="selectRole('Teacher')">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                                <div>Teacher</div>
+                                <input type="radio" asp-for="Role" value="Teacher" />
+                            </div>
+                        </div>
+                        <span asp-validation-for="Role" class="text-danger"></span>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">Submit</button>
+                </form>
+            </div>
+            
+            <!-- Footer -->
+            <div class="auth-footer">
+                <p>Already have an account?</p>
+                <a href="@Url.Action("Login", "Account")" class="btn-outline">Sign In</a>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function switchTab(tab) {
+            if (tab === 'login') {
+                window.location.href = '@Url.Action("Login", "Account")';
+            }
+        }
+        
+        function selectRole(role) {
+            const options = document.querySelectorAll('.role-option');
+            const inputs = document.querySelectorAll('input[name="Role"]');
+            
+            options.forEach(option => option.classList.remove('selected'));
+            inputs.forEach(input => input.checked = false);
+            
+            const selectedOption = Array.from(options).find(option => 
+                option.textContent.trim().includes(role)
+            );
+            const selectedInput = document.querySelector(`input[value="${role}"]`);
+            
+            if (selectedOption && selectedInput) {
+                selectedOption.classList.add('selected');
+                selectedInput.checked = true;
+            }
+        }
+        
+        // Show validation errors if any
+        document.addEventListener('DOMContentLoaded', function() {
+            const errorSummary = document.querySelector('[asp-validation-summary]');
+            if (errorSummary && errorSummary.textContent.trim()) {
+                errorSummary.style.display = 'block';
+            }
+        });
+    </script>
+</body>
+</html>

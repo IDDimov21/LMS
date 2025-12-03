@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "courseId": 1,
+    "title": "Project - car dealership",
+    "description": "make a web app that works like a car dealership sales site",
+    "dueDate": "2025-11-14T22:10:11.435",
+    "maxPoints": 100,
+    "createdAt": "2025-10-28T21:18:14.8464632Z",
+    "createdByTeacherId": 1,
+    "isActive": true
+  }
+]

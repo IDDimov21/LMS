@@ -1,0 +1,199 @@
+@model StudentDashboardViewModel
+@{
+    ViewData["Title"] = "Student Activity";
+}
+
+<!-- Header -->
+<div class="content-header">
+    <div>
+        <h1 class="page-title">Student Activity</h1>
+    </div>
+    <div class="user-info">
+        <div style="text-align: right; margin-right: 15px;">
+            <div style="font-size: 0.9rem; color: #6c757d;">Courses</div>
+            <div style="font-size: 1.1rem; font-weight: 600;">@Model.Courses.Count</div>
+        </div>
+        <div style="text-align: right; margin-right: 15px;">
+            <div style="font-size: 0.9rem; color: #6c757d;">Progress</div>
+            <div style="font-size: 1.1rem; font-weight: 600;">@Model.OverallProgress%</div>
+        </div>
+        <div class="progress-bar">
+            <div class="progress-fill" style="width: @Model.OverallProgress%"></div>
+        </div>
+        <a href="@Url.Action("Profile", "StudentDashboard")" class="btn-outline" style="color: #6c757d; border-color: #dee2e6; text-decoration: none;">
+            <i class="fas fa-user"></i> View Your Profile
+        </a>
+    </div>
+</div>
+
+<!-- Online Courses Section -->
+<div class="section-header">
+    <h2 class="section-title">ONLINE COURSES</h2>
+    <div class="section-nav">
+        <div class="nav-arrow"><i class="fas fa-chevron-left"></i></div>
+        <div class="nav-arrow"><i class="fas fa-chevron-right"></i></div>
+    </div>
+</div>
+
+@if (!Model.Courses.Any())
+{
+    <div class="courses-grid">
+        <div class="course-card chemistry">
+            <div class="course-header">
+                <div class="course-category">CHEMISTRY</div>
+                <h3 class="course-title">UX Science progress experiment.</h3>
+                <p class="course-description">Learn the fundamentals of user experience design through hands-on experiments.</p>
+                <div class="course-stats">
+                    <span><i class="fas fa-users"></i> 230 Students</span>
+                    <span><i class="fas fa-clock"></i> 8h 30m</span>
+                </div>
+            </div>
+            <div class="course-footer">
+                <span>85% Complete</span>
+                <a href="@Url.Action("JoinCourse", "StudentDashboard")" class="btn-outline">Join Course</a>
+            </div>
+        </div>
+        
+        <div class="course-card geography">
+            <div class="course-header">
+                <div class="course-category">GEOGRAPHY</div>
+                <h3 class="course-title">Discovering new places around the world.</h3>
+                <p class="course-description">Explore different cultures and geographical features from around the globe.</p>
+                <div class="course-stats">
+                    <span><i class="fas fa-plus"></i> Add to your courses</span>
+                </div>
+            </div>
+            <div class="course-footer">
+                <span>14 Hours Left at the End</span>
+                <a href="@Url.Action("JoinCourse", "StudentDashboard")" class="btn-outline">Join Course</a>
+            </div>
+        </div>
+        
+        <div class="course-card physical">
+            <div class="course-header">
+                <div class="course-category">PHYSICAL EDUCATION</div>
+                <h3 class="course-title">Volleyball college course valid certificate.</h3>
+                <p class="course-description">Professional volleyball training with certified instructors and valid certification.</p>
+                <div class="course-stats">
+                    <span><i class="fas fa-certificate"></i> Certificate Available</span>
+                </div>
+            </div>
+            <div class="course-footer">
+                <span>Get Certificate</span>
+                <a href="@Url.Action("JoinCourse", "StudentDashboard")" class="btn-outline">Join Course</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Second Row -->
+    <div class="courses-grid">
+        <div class="course-card maths">
+            <div class="course-header">
+                <div class="course-category">MATHS</div>
+                <h3 class="course-title">KS2 Maths : Division & Fractions.</h3>
+                <p class="course-description">Master division and fractions with interactive lessons and practice exercises.</p>
+                <div class="course-stats">
+                    <span><i class="fas fa-users"></i> 134 Students</span>
+                    <span><i class="fas fa-check"></i> 80/120 Complete</span>
+                </div>
+            </div>
+            <div class="course-footer">
+                <span>67% Complete</span>
+                <a href="@Url.Action("JoinCourse", "StudentDashboard")" class="btn-outline">Continue</a>
+            </div>
+        </div>
+        
+        <div class="course-card english">
+            <div class="course-header">
+                <div class="course-category">ENGLISH</div>
+                <h3 class="course-title">English course for Beginners</h3>
+                <p class="course-description">Start your English learning journey with basic grammar and vocabulary.</p>
+                <div class="course-stats">
+                    <span><i class="fas fa-clock"></i> 1 Hour Left</span>
+                    <span><i class="fas fa-star"></i> 4.8 Rating</span>
+                </div>
+            </div>
+            <div class="course-footer">
+                <span>Almost Done!</span>
+                <a href="@Url.Action("JoinCourse", "StudentDashboard")" class="btn-outline">Finish</a>
+            </div>
+        </div>
+    </div>
+}
+else
+{
+    <div class="courses-grid">
+        @for (int i = 0; i < Model.Courses.Count; i++)
+        {
+            var course = Model.Courses[i];
+            var enrollment = Model.Enrollments[i];
+            var courseClass = course.Subject.ToLower().Replace(" ", "");
+            
+            <div class="course-card @courseClass">
+                <div class="course-header">
+                    <div class="course-category">@course.Subject.ToUpper()</div>
+                    <h3 class="course-title">@course.Name</h3>
+                    <p class="course-description">@course.Description</p>
+                    <div class="course-stats">
+                        <span><i class="fas fa-calendar"></i> Joined @enrollment.JoinDate.ToString("MMM dd")</span>
+                        @if (enrollment.Grade.HasValue)
+                        {
+                            <span><i class="fas fa-star"></i> Grade: @enrollment.Grade.Value%</span>
+                        }
+                    </div>
+                </div>
+                <div class="course-footer">
+                    @if (enrollment.Grade.HasValue)
+                    {
+                        <span>Grade: @enrollment.Grade.Value%</span>
+                    }
+                    else
+                    {
+                        <span>In Progress</span>
+                    }
+                    <a href="@Url.Action("CourseDetails", "StudentDashboard", new { id = course.Id })" class="btn-outline">View Course</a>
+                </div>
+            </div>
+        }
+    </div>
+}
+
+@if (Model.Teachers.Any())
+{
+    <!-- Teachers Section -->
+    <div class="section-header" style="margin-top: 50px;">
+        <h2 class="section-title">YOUR TEACHERS</h2>
+        <div class="section-nav">
+            <div class="nav-arrow"><i class="fas fa-chevron-left"></i></div>
+            <div class="nav-arrow"><i class="fas fa-chevron-right"></i></div>
+        </div>
+    </div>
+
+    <div class="teachers-grid">
+        @foreach (var teacher in Model.Teachers)
+        {
+            <div class="teacher-card">
+                @if (!string.IsNullOrEmpty(teacher.ProfilePicturePath))
+                {
+                    <img src="@teacher.ProfilePicturePath" alt="@teacher.Name" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin: 0 auto 15px; border: 3px solid #e1e5e9;">
+                }
+                else
+                {
+                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #00bcd4, #26c6da); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px;">
+                        <i class="fas fa-user" style="color: white; font-size: 2rem;"></i>
+                    </div>
+                }
+                <h4 class="teacher-name">@teacher.Name</h4>
+                <p class="teacher-subject">@teacher.Subject Teacher</p>
+                <p style="font-size: 0.8rem; color: #6c757d;">@teacher.Email</p>
+            </div>
+        }
+    </div>
+}
+
+<!-- Quick Actions -->
+<div style="position: fixed; bottom: 30px; right: 30px;">
+    <a href="@Url.Action("JoinCourse", "StudentDashboard")" class="btn-primary" style="border-radius: 50%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; box-shadow: 0 4px 15px rgba(0,188,212,0.3);">
+        <i class="fas fa-plus"></i>
+    </a>
+</div>

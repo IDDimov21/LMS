@@ -1,0 +1,387 @@
+@model CourseDetailsViewModel
+@{
+    ViewData["Title"] = $"{Model.Course.Name} - Course Management";
+}
+
+<!-- Header -->
+<div class="content-header">
+    <div>
+        <h1 class="page-title">@Model.Course.Name</h1>
+        <p style="color: #6c757d; margin: 5px 0 0 0;">@Model.Course.Subject • Course Key: <strong>@Model.Course.CourseKey</strong></p>
+    </div>
+    <div class="user-info">
+        <div style="text-align: right; margin-right: 15px;">
+            <div style="font-size: 0.9rem; color: #6c757d;">Students</div>
+            <div style="font-size: 1.1rem; font-weight: 600;">@Model.Enrollments.Count</div>
+        </div>
+        <div style="text-align: right; margin-right: 15px;">
+            <div style="font-size: 0.9rem; color: #6c757d;">Materials</div>
+            <div style="font-size: 1.1rem; font-weight: 600;">@Model.Materials.Count</div>
+        </div>
+        <a href="@Url.Action("Index", "TeacherDashboard")" class="btn-outline">
+            <i class="fas fa-arrow-left"></i> Back to Dashboard
+        </a>
+    </div>
+</div>
+
+<!-- Course Description -->
+<div style="background: white; border-radius: 8px; padding: 30px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 30px;">
+    <h3 style="color: #2c3e50; margin-bottom: 15px;">
+        <i class="fas fa-info-circle" style="color: #00bcd4; margin-right: 10px;"></i>
+        Course Description
+    </h3>
+    <p style="color: #6c757d; line-height: 1.6; font-size: 1.1rem;">@Model.Course.Description</p>
+    
+    <div style="margin-top: 20px; padding: 15px; background: #e3f2fd; border-radius: 8px; border-left: 4px solid #00bcd4;">
+        <strong style="color: #2c3e50;">Share this course key with your students:</strong>
+        <div style="font-size: 1.5rem; font-weight: 700; color: #00bcd4; margin-top: 5px; letter-spacing: 2px;">@Model.Course.CourseKey</div>
+    </div>
+</div>
+
+<div style="display: grid; grid-template-columns: 2fr 1fr; gap: 30px;">
+    <!-- Left Column: Materials and Assignments -->
+    <div>
+        <!-- Course Materials -->
+        <div class="section-header">
+            <h2 class="section-title">
+                <i class="fas fa-folder-open" style="margin-right: 10px; color: #00bcd4;"></i>
+                Course Materials
+            </h2>
+            <a href="@Url.Action("UploadMaterial", "TeacherDashboard", new { courseId = Model.Course.Id })" class="btn-primary">
+                <i class="fas fa-plus"></i> Add Material
+            </a>
+        </div>
+        
+        <div style="background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 30px;">
+            @if (!Model.Materials.Any())
+            {
+                <div style="padding: 40px; text-align: center;">
+                    <i class="fas fa-folder-open" style="font-size: 3rem; color: #dee2e6; margin-bottom: 20px;"></i>
+                    <h4 style="color: #6c757d; margin-bottom: 15px;">No Materials Uploaded</h4>
+                    <p style="color: #6c757d; margin-bottom: 20px;">Start by uploading course materials for your students.</p>
+                    <a href="@Url.Action("UploadMaterial", "TeacherDashboard", new { courseId = Model.Course.Id })" class="btn-primary">
+                        <i class="fas fa-upload"></i> Upload First Material
+                    </a>
+                </div>
+            }
+            else
+            {
+                <div style="padding: 20px;">
+                    @foreach (var material in Model.Materials)
+                    {
+                        <div style="display: flex; align-items: center; padding: 15px; border-bottom: 1px solid #f1f3f4; transition: background-color 0.3s ease;">
+                            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #4caf50, #66bb6a); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-right: 15px;">
+                                <i class="fas fa-file-alt" style="color: white; font-size: 1.2rem;"></i>
+                            </div>
+                            <div style="flex: 1;">
+                                <h5 style="color: #2c3e50; margin-bottom: 5px; font-weight: 600;">@material.Title</h5>
+                                @if (!string.IsNullOrEmpty(material.Description))
+                                {
+                                    <p style="color: #6c757d; margin-bottom: 5px; font-size: 0.9rem;">@material.Description</p>
+                                }
+                                <div style="margin-bottom: 5px;">
+                                    @if (!string.IsNullOrEmpty(material.FilePath))
+                                    {
+                                        <a href="@material.FilePath" target="_blank" style="color: #00bcd4; text-decoration: none; font-size: 0.9rem;">
+                                            <i class="fas fa-download"></i> Download File
+                                        </a>
+                                    }
+                                </div>
+                                <small style="color: #6c757d;">
+                                    <i class="fas fa-calendar"></i> Uploaded @material.UploadedAt.ToString("MMM dd, yyyy")
+                                </small>
+                            </div>
+                            <div style="display: flex; gap: 10px;">
+                                <button class="btn-outline" style="padding: 5px 10px; font-size: 0.9rem;">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                                <button class="btn-outline" style="padding: 5px 10px; font-size: 0.9rem; color: #dc3545; border-color: #dc3545;">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+        </div>
+        
+        <!-- Assignments -->
+        <div class="section-header">
+            <h2 class="section-title">
+                <i class="fas fa-tasks" style="margin-right: 10px; color: #00bcd4;"></i>
+                Assignments
+            </h2>
+            <a href="@Url.Action("CreateAssignment", "TeacherDashboard", new { courseId = Model.Course.Id })" class="btn-primary">
+                <i class="fas fa-plus"></i> Create Assignment
+            </a>
+        </div>
+        
+        <div style="background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+            @if (!Model.Assignments.Any())
+            {
+                <div style="padding: 40px; text-align: center;">
+                    <i class="fas fa-tasks" style="font-size: 3rem; color: #dee2e6; margin-bottom: 20px;"></i>
+                    <h4 style="color: #6c757d; margin-bottom: 15px;">No Assignments Created</h4>
+                    <p style="color: #6c757d; margin-bottom: 20px;">Create assignments to assess your students' progress.</p>
+                    <a href="@Url.Action("CreateAssignment", "TeacherDashboard", new { courseId = Model.Course.Id })" class="btn-primary">
+                        <i class="fas fa-plus-circle"></i> Create First Assignment
+                    </a>
+                </div>
+            }
+            else
+            {
+                <div style="padding: 20px;">
+                    @foreach (var assignment in Model.Assignments)
+                    {
+                        var isOverdue = assignment.DueDate < DateTime.UtcNow;
+                        var daysUntilDue = (assignment.DueDate - DateTime.UtcNow).Days;
+                        
+                        <div style="padding: 20px; border-bottom: 1px solid #f1f3f4; transition: background-color 0.3s ease;">
+                            <div style="display: flex; justify-content: between; align-items: start; margin-bottom: 10px;">
+                                <h5 style="color: #2c3e50; margin-bottom: 5px; font-weight: 600; flex: 1;">@assignment.Title</h5>
+                                @if (isOverdue)
+                                {
+                                    <span style="background: #ff5722; color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">
+                                        <i class="fas fa-exclamation-triangle"></i> Overdue
+                                    </span>
+                                }
+                                else if (daysUntilDue <= 3)
+                                {
+                                    <span style="background: #ff9800; color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">
+                                        <i class="fas fa-clock"></i> Due Soon
+                                    </span>
+                                }
+                                else
+                                {
+                                    <span style="background: #4caf50; color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">
+                                        <i class="fas fa-check"></i> Active
+                                    </span>
+                                }
+                            </div>
+                            
+                            <p style="color: #6c757d; margin-bottom: 15px; line-height: 1.5;">@assignment.Description</p>
+                            
+                            <div style="display: flex; justify-content: between; align-items: center;">
+                                <div style="display: flex; gap: 20px; font-size: 0.9rem; color: #6c757d;">
+                                    <span>
+                                        <i class="fas fa-calendar-alt"></i> 
+                                        Due: @assignment.DueDate.ToString("MMM dd, yyyy")
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-star"></i> 
+                                        Max Points: @assignment.MaxPoints
+                                    </span>
+                                </div>
+                                <div style="display: flex; gap: 10px;">
+                                    <a href="@Url.Action("ViewSubmissions", "TeacherDashboard", new { assignmentId = assignment.Id })" class="btn-outline" style="padding: 5px 15px; font-size: 0.9rem;">
+                                        <i class="fas fa-eye"></i> View Submissions
+                                    </a>
+                                    <a href="@Url.Action("EditAssignment", "TeacherDashboard", new { id = assignment.Id })" class="btn-outline" style="padding: 5px 10px; font-size: 0.9rem;">
+                                        <i class="fas fa-edit"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+        </div>
+    </div>
+    
+    <!-- Right Column: Enrolled Students -->
+    <div>
+        <div class="section-header">
+            <h2 class="section-title">
+                <i class="fas fa-users" style="margin-right: 10px; color: #00bcd4;"></i>
+                Enrolled Students (@Model.Enrollments.Count)
+            </h2>
+        </div>
+        
+        <div style="background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 30px;">
+            @if (!Model.Enrollments.Any())
+            {
+                <div style="padding: 30px; text-align: center;">
+                    <i class="fas fa-user-plus" style="font-size: 2.5rem; color: #dee2e6; margin-bottom: 15px;"></i>
+                    <h4 style="color: #6c757d; margin-bottom: 10px;">No Students Enrolled</h4>
+                    <p style="color: #6c757d; font-size: 0.9rem; margin-bottom: 15px;">Share the course key with students:</p>
+                    <div style="background: #f8f9fa; padding: 10px; border-radius: 5px; font-family: monospace; font-weight: bold; color: #00bcd4;">
+                        @Model.Course.CourseKey
+                    </div>
+                </div>
+            }
+            else
+            {
+                <div style="padding: 15px;">
+@foreach (var enrollment in Model.Enrollments)
+{
+    <div style="display: flex; align-items: center; padding: 12px; border-bottom: 1px solid #f1f3f4;">
+        @if (!string.IsNullOrEmpty(enrollment.StudentProfilePicturePath))
+        {
+            <img src="@enrollment.StudentProfilePicturePath" alt="@enrollment.StudentName" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover; margin-right: 12px; border: 2px solid #e1e5e9;">
+        }
+        else
+        {
+            <div style="width: 40px; height: 40px; background: linear-gradient(135deg, #00bcd4, #26c6da); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 12px;">
+                <i class="fas fa-user" style="color: white; font-size: 1rem;"></i>
+            </div>
+        }
+        <div style="flex: 1;">
+            <div style="font-weight: 500; color: #2c3e50; font-size: 0.95rem;">@enrollment.StudentName</div>
+            <div style="font-size: 0.8rem; color: #6c757d;">
+                Joined @enrollment.JoinDate.ToString("MMM dd") • @enrollment.StudentEmail
+            </div>
+        </div>
+                            <div style="display: flex; align-items: center; gap: 10px;">
+                                @if (enrollment.Grade.HasValue)
+                                {
+                                    <span style="background: #4caf50; color: white; padding: 3px 8px; border-radius: 12px; font-size: 0.8rem;">
+                                        @enrollment.Grade.Value%
+                                    </span>
+                                }
+                                else
+                                {
+                                    <span style="background: #f8f9fa; color: #6c757d; padding: 3px 8px; border-radius: 12px; font-size: 0.8rem;">
+                                        No Grade
+                                    </span>
+                                }
+                                <button onclick="openGradeStudentModal(@enrollment.Id, @enrollment.UserId, @Model.Course.Id, @(enrollment.Grade ?? 0))" 
+                                        class="btn-outline" style="padding: 3px 8px; font-size: 0.8rem;">
+                                    <i class="fas fa-star"></i>
+                                </button>
+                                <button onclick="removeStudent(@enrollment.Id, @Model.Course.Id)" 
+                                        class="btn-outline" style="padding: 3px 8px; font-size: 0.8rem; color: #dc3545; border-color: #dc3545;">
+                                    <i class="fas fa-user-times"></i>
+                                </button>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+        </div>
+        
+        <!-- Course Statistics -->
+        <div style="background: white; border-radius: 8px; padding: 25px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+            <h3 style="color: #2c3e50; margin-bottom: 20px;">
+                <i class="fas fa-chart-bar" style="color: #00bcd4; margin-right: 10px;"></i>
+                Course Statistics
+            </h3>
+            
+            <div style="margin-bottom: 20px;">
+                <div style="display: flex; justify-content: between; margin-bottom: 5px;">
+                    <span style="color: #6c757d; font-size: 0.9rem;">Assignment Completion</span>
+                    <span style="color: #2c3e50; font-weight: 600;">@Model.Statistics.AssignmentCompletionRate%</span>
+                </div>
+                <div style="width: 100%; height: 8px; background: #f1f3f4; border-radius: 4px; overflow: hidden;">
+                    <div style="width: @Model.Statistics.AssignmentCompletionRate%; height: 100%; background: linear-gradient(90deg, #4caf50, #66bb6a);"></div>
+                </div>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 20px;">
+                <div style="text-align: center; padding: 15px; background: #f8f9fa; border-radius: 8px;">
+                    <div style="font-size: 1.5rem; font-weight: 700; color: #00bcd4;">@Model.Statistics.AverageGrade</div>
+                    <div style="color: #6c757d; font-size: 0.8rem;">Avg Grade</div>
+                </div>
+                <div style="text-align: center; padding: 15px; background: #f8f9fa; border-radius: 8px;">
+                    <div style="font-size: 1.5rem; font-weight: 700; color: #4caf50;">@Model.Statistics.GradedSubmissions</div>
+                    <div style="color: #6c757d; font-size: 0.8rem;">Graded</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Student Grade Modal -->
+<div id="studentGradeModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 1000;">
+    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: white; padding: 30px; border-radius: 8px; width: 90%; max-width: 400px;">
+        <h3 style="color: #2c3e50; margin-bottom: 20px;">Grade Student</h3>
+        <form id="studentGradeForm">
+            <input type="hidden" id="enrollmentId" />
+            <input type="hidden" id="courseId" />
+            <div style="margin-bottom: 20px;">
+                <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #2c3e50;">Overall Grade (%)</label>
+                <input type="number" id="studentGrade" min="0" max="100" 
+                       style="width: 100%; padding: 10px; border: 2px solid #e1e5e9; border-radius: 5px;" />
+            </div>
+            <div style="display: flex; gap: 10px; justify-content: flex-end;">
+                <button type="button" onclick="closeStudentGradeModal()" 
+                        style="padding: 10px 20px; background: #6c757d; color: white; border: none; border-radius: 5px;">
+                    Cancel
+                </button>
+                <button type="submit" 
+                        style="padding: 10px 20px; background: #00bcd4; color: white; border: none; border-radius: 5px;">
+                    Save Grade
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    function openGradeStudentModal(enrollmentId, studentId, courseId, currentGrade) {
+        document.getElementById('enrollmentId').value = enrollmentId;
+        document.getElementById('courseId').value = courseId;
+        document.getElementById('studentGrade').value = currentGrade;
+        document.getElementById('studentGradeModal').style.display = 'block';
+    }
+
+    function closeStudentGradeModal() {
+        document.getElementById('studentGradeModal').style.display = 'none';
+        document.getElementById('studentGradeForm').reset();
+    }
+
+    function removeStudent(enrollmentId, courseId) {
+        if (confirm('Are you sure you want to remove this student from the course?')) {
+            const form = document.createElement('form');
+            form.method = 'POST';
+            form.action = '@Url.Action("RemoveStudent", "TeacherDashboard")';
+            
+            const enrollmentInput = document.createElement('input');
+            enrollmentInput.type = 'hidden';
+            enrollmentInput.name = 'enrollmentId';
+            enrollmentInput.value = enrollmentId;
+            
+            const courseInput = document.createElement('input');
+            courseInput.type = 'hidden';
+            courseInput.name = 'courseId';
+            courseInput.value = courseId;
+            
+            form.appendChild(enrollmentInput);
+            form.appendChild(courseInput);
+            document.body.appendChild(form);
+            form.submit();
+        }
+    }
+
+    document.getElementById('studentGradeForm').addEventListener('submit', async function(e) {
+        e.preventDefault();
+        
+        const enrollmentId = document.getElementById('enrollmentId').value;
+        const courseId = document.getElementById('courseId').value;
+        const grade = document.getElementById('studentGrade').value;
+        
+        try {
+            const response = await fetch('@Url.Action("UpdateStudentGrade", "TeacherDashboard")', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded',
+                },
+                body: `enrollmentId=${enrollmentId}&courseId=${courseId}&grade=${grade}`
+            });
+            
+            if (response.ok) {
+                location.reload();
+            } else {
+                alert('Error updating grade');
+            }
+        } catch (error) {
+            alert('Error updating grade');
+        }
+    });
+
+    // Close modal when clicking outside
+    document.getElementById('studentGradeModal').addEventListener('click', function(e) {
+        if (e.target === this) {
+            closeStudentGradeModal();
+        }
+    });
+</script>

@@ -1,0 +1,189 @@
+@model StudentCourseDetailsViewModel
+@{
+    ViewData["Title"] = $"{Model.Course.Name} - Course Details";
+}
+
+<!-- Header -->
+<div class="content-header">
+    <div>
+        <h1 class="page-title">@Model.Course.Name</h1>
+        <p style="color: #6c757d; margin: 5px 0 0 0;">@Model.Course.Subject • Course Key: @Model.Course.CourseKey</p>
+    </div>
+    <div class="user-info">
+        <div style="text-align: right; margin-right: 15px;">
+            <div style="font-size: 0.9rem; color: #6c757d;">Materials</div>
+            <div style="font-size: 1.1rem; font-weight: 600;">@Model.Materials.Count</div>
+        </div>
+        <div style="text-align: right; margin-right: 15px;">
+            <div style="font-size: 0.9rem; color: #6c757d;">Assignments</div>
+            <div style="font-size: 1.1rem; font-weight: 600;">@Model.Assignments.Count</div>
+        </div>
+        <a href="@Url.Action("Index", "StudentDashboard")" class="btn-outline">
+            <i class="fas fa-arrow-left"></i> Back to Courses
+        </a>
+    </div>
+</div>
+
+<!-- Course Description -->
+<div style="background: white; border-radius: 8px; padding: 30px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 30px;">
+    <h3 style="color: #2c3e50; margin-bottom: 15px;">
+        <i class="fas fa-info-circle" style="color: #00bcd4; margin-right: 10px;"></i>
+        About This Course
+    </h3>
+    <p style="color: #6c757d; line-height: 1.6; font-size: 1.1rem;">@Model.Course.Description</p>
+</div>
+
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+    <!-- Course Materials -->
+    <div>
+        <div class="section-header">
+            <h2 class="section-title">
+                <i class="fas fa-folder-open" style="margin-right: 10px; color: #00bcd4;"></i>
+                Course Materials
+            </h2>
+        </div>
+        
+        <div style="background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+            @if (!Model.Materials.Any())
+            {
+                <div style="padding: 40px; text-align: center;">
+                    <i class="fas fa-folder-open" style="font-size: 3rem; color: #dee2e6; margin-bottom: 20px;"></i>
+                    <h4 style="color: #6c757d; margin-bottom: 10px;">No Materials Yet</h4>
+                    <p style="color: #6c757d;">Your teacher hasn't uploaded any materials for this course yet.</p>
+                </div>
+            }
+            else
+            {
+                <div style="padding: 20px;">
+                    @foreach (var material in Model.Materials)
+                    {
+                        <div style="display: flex; align-items: center; padding: 15px; border-bottom: 1px solid #f1f3f4; transition: background-color 0.3s ease;">
+                            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #4caf50, #66bb6a); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-right: 15px;">
+                                <i class="fas fa-file-alt" style="color: white; font-size: 1.2rem;"></i>
+                            </div>
+                            <div style="flex: 1;">
+                                <h5 style="color: #2c3e50; margin-bottom: 5px; font-weight: 600;">@material.Title</h5>
+                                @if (!string.IsNullOrEmpty(material.Description))
+                                {
+                                    <p style="color: #6c757d; margin-bottom: 5px; font-size: 0.9rem;">@material.Description</p>
+                                }
+                                <small style="color: #6c757d;">
+                                    <i class="fas fa-calendar"></i> Uploaded @material.UploadedAt.ToString("MMM dd, yyyy")
+                                </small>
+                            </div>
+                            @if (!string.IsNullOrEmpty(material.FilePath))
+                            {
+                                <a href="@material.FilePath" class="btn-primary" style="padding: 8px 16px;" target="_blank">
+                                    <i class="fas fa-download"></i> Download
+                                </a>
+                            }
+                        </div>
+                    }
+                </div>
+            }
+        </div>
+    </div>
+    
+    <!-- Assignments -->
+    <div>
+        <div class="section-header">
+            <h2 class="section-title">
+                <i class="fas fa-tasks" style="margin-right: 10px; color: #00bcd4;"></i>
+                Assignments
+            </h2>
+        </div>
+        
+        <div style="background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+            @if (!Model.Assignments.Any())
+            {
+                <div style="padding: 40px; text-align: center;">
+                    <i class="fas fa-tasks" style="font-size: 3rem; color: #dee2e6; margin-bottom: 20px;"></i>
+                    <h4 style="color: #6c757d; margin-bottom: 10px;">No Assignments Yet</h4>
+                    <p style="color: #6c757d;">Your teacher hasn't created any assignments for this course yet.</p>
+                </div>
+            }
+            else
+            {
+                <div style="padding: 20px;">
+                    @foreach (var assignment in Model.Assignments)
+                    {
+                        var isOverdue = assignment.DueDate < DateTime.UtcNow;
+                        var daysUntilDue = (assignment.DueDate - DateTime.UtcNow).Days;
+                        
+                        <div style="padding: 20px; border-bottom: 1px solid #f1f3f4; transition: background-color 0.3s ease;">
+                            <div style="display: flex; justify-content: between; align-items: start; margin-bottom: 10px;">
+                                <h5 style="color: #2c3e50; margin-bottom: 5px; font-weight: 600; flex: 1;">@assignment.Title</h5>
+                                @if (isOverdue)
+                                {
+                                    <span style="background: #ff5722; color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">
+                                        <i class="fas fa-exclamation-triangle"></i> Overdue
+                                    </span>
+                                }
+                                else if (daysUntilDue <= 3)
+                                {
+                                    <span style="background: #ff9800; color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">
+                                        <i class="fas fa-clock"></i> Due Soon
+                                    </span>
+                                }
+                                else
+                                {
+                                    <span style="background: #4caf50; color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">
+                                        <i class="fas fa-check"></i> Active
+                                    </span>
+                                }
+                            </div>
+                            
+                            <p style="color: #6c757d; margin-bottom: 15px; line-height: 1.5;">@assignment.Description</p>
+                            
+                            <div style="display: flex; justify-content: between; align-items: center;">
+                                <div style="display: flex; gap: 20px; font-size: 0.9rem; color: #6c757d;">
+                                    <span>
+                                        <i class="fas fa-calendar-alt"></i> 
+                                        Due: @assignment.DueDate.ToString("MMM dd, yyyy")
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-star"></i> 
+                                        Max Points: @assignment.MaxPoints
+                                    </span>
+                                </div>
+                                <a href="@Url.Action("SubmitAssignment", "StudentDashboard", new { assignmentId = assignment.Id })" class="btn-primary" style="padding: 8px 16px;">
+                                    <i class="fas fa-upload"></i> Submit
+                                </a>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<!-- Course Progress -->
+<div style="background: white; border-radius: 8px; padding: 30px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-top: 30px;">
+    <h3 style="color: #2c3e50; margin-bottom: 20px;">
+        <i class="fas fa-chart-line" style="color: #00bcd4; margin-right: 10px;"></i>
+        Your Progress
+    </h3>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
+        <div style="text-align: center; padding: 20px; background: #f8f9fa; border-radius: 8px;">
+            <div style="font-size: 2rem; font-weight: 700; color: #00bcd4; margin-bottom: 5px;">@Model.Materials.Count</div>
+            <div style="color: #6c757d; font-size: 0.9rem;">Materials Accessed</div>
+        </div>
+        
+        <div style="text-align: center; padding: 20px; background: #f8f9fa; border-radius: 8px;">
+            <div style="font-size: 2rem; font-weight: 700; color: #4caf50; margin-bottom: 5px;">@Model.Assignments.Count</div>
+            <div style="color: #6c757d; font-size: 0.9rem;">Assignments Available</div>
+        </div>
+        
+        <div style="text-align: center; padding: 20px; background: #f8f9fa; border-radius: 8px;">
+            <div style="font-size: 2rem; font-weight: 700; color: #ff9800; margin-bottom: 5px;">85%</div>
+            <div style="color: #6c757d; font-size: 0.9rem;">Course Progress</div>
+        </div>
+        
+        <div style="text-align: center; padding: 20px; background: #f8f9fa; border-radius: 8px;">
+            <div style="font-size: 2rem; font-weight: 700; color: #9c27b0; margin-bottom: 5px;">A-</div>
+            <div style="color: #6c757d; font-size: 0.9rem;">Current Grade</div>
+        </div>
+    </div>
+</div>

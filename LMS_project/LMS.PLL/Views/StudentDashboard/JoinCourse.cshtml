@@ -1,0 +1,81 @@
+@model JoinCourseViewModel
+@{
+    ViewData["Title"] = "Join Course";
+}
+
+<!-- Header -->
+<div class="content-header">
+    <div>
+        <h1 class="page-title">Join a Course</h1>
+        <p style="color: #6c757d; margin: 5px 0 0 0;">Enter the course key provided by your teacher</p>
+    </div>
+</div>
+
+<div style="max-width: 600px; margin: 0 auto;">
+    <div class="form-container">
+        <div style="text-align: center; margin-bottom: 30px;">
+            <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #00bcd4, #26c6da); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;">
+                <i class="fas fa-key" style="font-size: 2rem; color: white;"></i>
+            </div>
+            <h2 style="color: #2c3e50; margin-bottom: 10px;">Join Course</h2>
+            <p style="color: #6c757d;">Ask your teacher for the course key to join their course</p>
+        </div>
+        
+        <form asp-action="JoinCourse" method="post">
+            <div asp-validation-summary="All" class="text-danger" style="background: #fee; padding: 15px; border-radius: 8px; margin-bottom: 25px; display: none;"></div>
+            
+            <div class="form-group">
+                <label asp-for="CourseKey" class="form-label">
+                    <i class="fas fa-key" style="margin-right: 8px; color: #6c757d;"></i>
+                    Course Key
+                </label>
+                <input asp-for="CourseKey" class="form-control" placeholder="Enter course key (e.g., ABC12345)" style="font-size: 1.1rem; padding: 15px; text-align: center; letter-spacing: 2px; text-transform: uppercase;" />
+                <span asp-validation-for="CourseKey" class="text-danger"></span>
+                <div style="font-size: 0.9rem; color: #6c757d; margin-top: 8px;">
+                    <i class="fas fa-info-circle"></i> Course keys are usually 8 characters long
+                </div>
+            </div>
+            
+            <div style="display: flex; gap: 15px; margin-top: 30px;">
+                <a href="@Url.Action("Index", "StudentDashboard")" class="btn-outline" style="flex: 1; text-align: center; padding: 15px;">
+                    <i class="fas fa-arrow-left" style="margin-right: 8px;"></i>
+                    Back to Dashboard
+                </a>
+                <button type="submit" class="btn-primary" style="flex: 1; padding: 15px; font-size: 1.1rem;">
+                    <i class="fas fa-plus-circle" style="margin-right: 8px;"></i>
+                    Join Course
+                </button>
+            </div>
+        </form>
+        
+        <!-- Help Section -->
+        <div style="margin-top: 40px; padding: 25px; background: #f8f9fa; border-radius: 8px; border-left: 4px solid #00bcd4;">
+            <h4 style="color: #2c3e50; margin-bottom: 15px;">
+                <i class="fas fa-question-circle" style="color: #00bcd4; margin-right: 8px;"></i>
+                Need Help?
+            </h4>
+            <ul style="color: #6c757d; line-height: 1.6; margin: 0; padding-left: 20px;">
+                <li>Ask your teacher for the course key</li>
+                <li>Course keys are case-insensitive</li>
+                <li>Make sure you're enrolled in the correct course</li>
+                <li>Contact your teacher if the key doesn't work</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Show validation errors if any
+    document.addEventListener('DOMContentLoaded', function() {
+        const errorSummary = document.querySelector('[asp-validation-summary]');
+        if (errorSummary && errorSummary.textContent.trim()) {
+            errorSummary.style.display = 'block';
+        }
+        
+        // Auto-format course key input
+        const courseKeyInput = document.querySelector('input[name="CourseKey"]');
+        courseKeyInput.addEventListener('input', function(e) {
+            e.target.value = e.target.value.toUpperCase();
+        });
+    });
+</script>

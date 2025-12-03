@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "C\u002B\u002B 12 grade coding",
+    "subject": "Computer Science",
+    "description": "12 grade comp science",
+    "courseKey": "1FA06B65",
+    "createdByTeacherId": 1,
+    "createdAt": "2025-10-28T20:59:31.9691372Z",
+    "isActive": true
+  },
+  {
+    "id": 2,
+    "name": "HTML/CSS course",
+    "subject": "Computer Science",
+    "description": "website training",
+    "courseKey": "74661C74",
+    "createdByTeacherId": 1,
+    "createdAt": "2025-10-28T21:04:25.2117375Z",
+    "isActive": true
+  }
+]

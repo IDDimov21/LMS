@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - StudentsWorld</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+<body>
+    @if (Context.Session.GetString("UserId") != null)
+    {
+        <div class="app-container">
+            <!-- Sidebar -->
+            <nav class="sidebar">
+                <div class="sidebar-header">
+                    <h3><i class="fas fa-graduation-cap"></i> StudentsWorld</h3>
+                </div>
+                
+                <div class="sidebar-nav">
+                    @{
+                        var userRole = Context.Session.GetString("UserRole");
+                        var userName = Context.Session.GetString("UserName");
+                    }
+                    
+                    @if (userRole == "Student")
+                    {
+                        <div class="nav-section">
+                            <div class="nav-section-title">Student Dashboard</div>
+                            <a href="@Url.Action("Index", "StudentDashboard")" class="nav-item active">
+                                <i class="fas fa-laptop"></i> My Courses
+                            </a>
+                            <a href="@Url.Action("JoinCourse", "StudentDashboard")" class="nav-item">
+                                <i class="fas fa-plus"></i> Join Course
+                            </a>
+                        </div>
+                    }
+                    else if (userRole == "Teacher")
+                    {
+                        <div class="nav-section">
+                            <div class="nav-section-title">Teacher Panel</div>
+                            <a href="@Url.Action("Index", "TeacherDashboard")" class="nav-item active">
+                                <i class="fas fa-tachometer-alt"></i> Dashboard
+                            </a>
+                            <a href="@Url.Action("CreateCourse", "TeacherDashboard")" class="nav-item">
+                                <i class="fas fa-plus-circle"></i> Create Course
+                            </a>
+                        </div>
+                    }
+                    
+                    <!-- Chat Section -->
+                    <div class="nav-section">
+                        <div class="nav-section-title">Communication</div>
+                        <a href="@Url.Action("Index", "Chat")" class="nav-item">
+                            <i class="fas fa-comments"></i> Chat
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- User Profile at Bottom -->
+                <div class="friends-section" style="border-top: 1px solid rgba(255,255,255,0.1); margin-top: auto;">
+                    <div class="friend-item">
+                        @{
+                            var userProfilePicture = Context.Session.GetString("UserProfilePicture");
+                        }
+                        @if (!string.IsNullOrEmpty(userProfilePicture))
+                        {
+                            <img src="@userProfilePicture" alt="@userName" class="friend-avatar">
+                        }
+                        else
+                        {
+                            <div class="friend-avatar" style="background: linear-gradient(135deg, #00bcd4, #26c6da); display: flex; align-items: center; justify-content: center; border-radius: 50%; width: 40px; height: 40px;">
+                                <i class="fas fa-user" style="color: white; font-size: 1.2rem;"></i>
+                            </div>
+                        }
+                        <div class="friend-info">
+                            <div class="friend-name">@userName</div>
+                            <div class="friend-status">@userRole</div>
+                        </div>
+                        <a href="@Url.Action("Logout", "Account")" class="btn-outline" style="padding: 5px 10px; font-size: 0.8rem;">
+                            <i class="fas fa-sign-out-alt"></i>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+            
+            <!-- Main Content -->
+            <main class="main-content">
+                @RenderBody()
+            </main>
+        </div>
+    }
+    else
+    {
+        @RenderBody()
+    }
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,109 @@
+@model CreateCourseViewModel
+@{
+    ViewData["Title"] = "Create Course";
+}
+
+<!-- Header -->
+<div class="content-header">
+    <div>
+        <h1 class="page-title">Create New Course</h1>
+        <p style="color: #6c757d; margin: 5px 0 0 0;">Share your knowledge with students around the world</p>
+    </div>
+</div>
+
+<div style="max-width: 800px; margin: 0 auto;">
+    <div class="form-container">
+        <div style="text-align: center; margin-bottom: 30px;">
+            <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #00bcd4, #26c6da); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;">
+                <i class="fas fa-plus-circle" style="font-size: 2rem; color: white;"></i>
+            </div>
+            <h2 style="color: #2c3e50; margin-bottom: 10px;">Create Course</h2>
+            <p style="color: #6c757d;">Fill in the details below to create your new course</p>
+        </div>
+        
+        <form asp-action="CreateCourse" method="post">
+            <div asp-validation-summary="All" class="text-danger" style="background: #fee; padding: 15px; border-radius: 8px; margin-bottom: 25px; display: none;"></div>
+            
+            <div class="form-group">
+                <label asp-for="Name" class="form-label">
+                    <i class="fas fa-book" style="margin-right: 8px; color: #6c757d;"></i>
+                    Course Name
+                </label>
+                <input asp-for="Name" class="form-control" placeholder="e.g., Introduction to Computer Science" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group">
+                <label asp-for="Subject" class="form-label">
+                    <i class="fas fa-tag" style="margin-right: 8px; color: #6c757d;"></i>
+                    Subject Category
+                </label>
+                <select asp-for="Subject" class="form-control" style="background: white;">
+                    <option value="">Select a subject</option>
+                    <option value="Mathematics">Mathematics</option>
+                    <option value="Science">Science</option>
+                    <option value="Chemistry">Chemistry</option>
+                    <option value="Physics">Physics</option>
+                    <option value="Biology">Biology</option>
+                    <option value="English">English</option>
+                    <option value="History">History</option>
+                    <option value="Geography">Geography</option>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Art">Art</option>
+                    <option value="Music">Music</option>
+                    <option value="Physical Education">Physical Education</option>
+                    <option value="Other">Other</option>
+                </select>
+                <span asp-validation-for="Subject" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group">
+                <label asp-for="Description" class="form-label">
+                    <i class="fas fa-align-left" style="margin-right: 8px; color: #6c757d;"></i>
+                    Course Description
+                </label>
+                <textarea asp-for="Description" class="form-control" rows="4" placeholder="Describe what students will learn in this course..."></textarea>
+                <span asp-validation-for="Description" class="text-danger"></span>
+                <div style="font-size: 0.9rem; color: #6c757d; margin-top: 8px;">
+                    <i class="fas fa-info-circle"></i> A good description helps students understand what they'll learn
+                </div>
+            </div>
+            
+            <div style="display: flex; gap: 15px; margin-top: 30px;">
+                <a href="@Url.Action("Index", "TeacherDashboard")" class="btn-outline" style="flex: 1; text-align: center; padding: 15px;">
+                    <i class="fas fa-arrow-left" style="margin-right: 8px;"></i>
+                    Back to Dashboard
+                </a>
+                <button type="submit" class="btn-primary" style="flex: 1; padding: 15px; font-size: 1.1rem;">
+                    <i class="fas fa-plus-circle" style="margin-right: 8px;"></i>
+                    Create Course
+                </button>
+            </div>
+        </form>
+        
+        <!-- Course Creation Tips -->
+        <div style="margin-top: 40px; padding: 25px; background: #f8f9fa; border-radius: 8px; border-left: 4px solid #00bcd4;">
+            <h4 style="color: #2c3e50; margin-bottom: 15px;">
+                <i class="fas fa-lightbulb" style="color: #00bcd4; margin-right: 8px;"></i>
+                Course Creation Tips
+            </h4>
+            <ul style="color: #6c757d; line-height: 1.6; margin: 0; padding-left: 20px;">
+                <li>Choose a clear, descriptive course name</li>
+                <li>Select the most appropriate subject category</li>
+                <li>Write a detailed description of learning objectives</li>
+                <li>After creation, you'll get a unique course key to share with students</li>
+                <li>You can add materials and assignments after creating the course</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Show validation errors if any
+    document.addEventListener('DOMContentLoaded', function() {
+        const errorSummary = document.querySelector('[asp-validation-summary]');
+        if (errorSummary && errorSummary.textContent.trim()) {
+            errorSummary.style.display = 'block';
+        }
+    });
+</script>

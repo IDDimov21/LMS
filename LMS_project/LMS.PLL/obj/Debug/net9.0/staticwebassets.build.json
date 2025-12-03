@@ -1,0 +1,3020 @@
+{
+  "Version": 1,
+  "Hash": "fGmIWq6yehTua+yR3dcgLy13Nj+FZZyKVwfQUMiyrnw=",
+  "Source": "LMS.PLL",
+  "BasePath": "_content/LMS.PLL",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "LMS.PLL\\wwwroot",
+      "Source": "LMS.PLL",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\1k3pf4b2dm-1iju49pxjl.gz",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min#[.{fingerprint=1iju49pxjl}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "lgkcfx1nal",
+      "Integrity": "lVW9OcXIlwEnVcrybbAKvOLFreW1KulyQb0+xSAn0LI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\24cndmxhhi-hfj8g4id1n.gz",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "lib/bootstrap/dist/css/bootstrap.min#[.{fingerprint=hfj8g4id1n}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "ysitnpwyox",
+      "Integrity": "cv9+JbHkvy1Gl7/RFyvtkaG53kwWeK8XrV8P9l3URic=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\6sgo9wl7pa-6t9nxjw50e.gz",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "lib/jquery/dist/jquery.min#[.{fingerprint=6t9nxjw50e}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "5kg5nrz4zh",
+      "Integrity": "6ymgcSgQQPDO4lQ06Rc2lxMuC3j1mzJkZfL89a0lI4c=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\7yo9tsbsky-7m23mmqjst.gz",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "js/site#[.{fingerprint=7m23mmqjst}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\js\\site.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "c0q8m9q4x4",
+      "Integrity": "rG+Lb5Cbi/hHoRKW8vEzmJ+lMQ2yHqyNbna9jcpt+Uc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\js\\site.js"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\84qffqage1-2t9attl33k.gz",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min#[.{fingerprint=2t9attl33k}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "f91mddhjul",
+      "Integrity": "4wAo0JmANZFmkSE4WBvrwMXkcQnqtoYgdeZkhyPvvF4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\jygwt54bso-grav12itif.gz",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "css/site#[.{fingerprint=grav12itif}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\css\\site.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "54cjp8y128",
+      "Integrity": "Ff3DTDGtlad373glOBBnYuI90M1Cq25dKUSrjhh31Mw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\mdlarpwgaw-frn32bbx1y.gz",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "lib/jquery-validation/dist/jquery.validate.min#[.{fingerprint=frn32bbx1y}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "p8x8gebpyn",
+      "Integrity": "SVLtZu7aoNtDMUJMc0klz5jht0+NC3N74FyTKlGerHw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\css\\site.css",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "grav12itif",
+      "Integrity": "PJEPJCkSOTUyvzgqzPlgH2imIMJORHn1CDX99m1U0+8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\js\\site.js",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "js/site#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7m23mmqjst",
+      "Integrity": "AYK5qVcAbQWIolaO4ueSvR9zavp9v6WnXn0xjAWpam4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\site.js"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "lib/bootstrap/dist/css/bootstrap.min#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hfj8g4id1n",
+      "Integrity": "o+vv26iqiITiPD7GqMJdLa8hSUoaME0c0ii+BQOmiko=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "1iju49pxjl",
+      "Integrity": "xymO5g2pMvXP/bUZpP4LTt3IrDQ/41qfiQKPU60OWhA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2t9attl33k",
+      "Integrity": "2s5yXvhaDS+7McN3WfLLe+IzFGSQVPSxzNXGmHcQfqE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "lib/jquery-validation/dist/jquery.validate.min#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "frn32bbx1y",
+      "Integrity": "9SZgBqbzH8KSoFco6yCM5rpBtZSC+UzjFrtOYPYTAFU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "lib/jquery/dist/jquery.min#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "6t9nxjw50e",
+      "Integrity": "ar5J45SCacQBdmGruTqj0IjC+Bpx0S9xqqtVYkp4SEc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.jpg",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "uploads/1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "lz8r684ywz",
+      "Integrity": "QQx/FKepxWdhcdFwnhjIMP8EA5JM0qcTKHKeuDLEs8c=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\2_1_20251028211922_553329645_875938414875236_687263953861341063_n.jpg",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "uploads/2_1_20251028211922_553329645_875938414875236_687263953861341063_n#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0itdbuccgt",
+      "Integrity": "mLlGHD9/p1Vr/2Zzc1P7vhOB9sqb9cx/s8JCX1n6ELs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\2_1_20251028211922_553329645_875938414875236_687263953861341063_n.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "uploads/profiles/1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "irysmusxbm",
+      "Integrity": "/qx2FmjLDYV8MDhycZ90haE5by+7X2eo8cRKyYBey6o=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\profiles\\1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221559_fdasf.png",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "uploads/profiles/2_20251028221559_fdasf#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "w35ud7a9js",
+      "Integrity": "pAF5l83XrKa+2sbzbt51qm5YzsymwPTkgeUgD8fByXQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\profiles\\2_20251028221559_fdasf.png"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221614_fdasf.png",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "uploads/profiles/2_20251028221614_fdasf#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "w35ud7a9js",
+      "Integrity": "pAF5l83XrKa+2sbzbt51qm5YzsymwPTkgeUgD8fByXQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\profiles\\2_20251028221614_fdasf.png"
+    },
+    {
+      "Identity": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028222457_fdasf.png",
+      "SourceId": "LMS.PLL",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\",
+      "BasePath": "_content/LMS.PLL",
+      "RelativePath": "uploads/profiles/2_20251028222457_fdasf#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "w35ud7a9js",
+      "Integrity": "pAF5l83XrKa+2sbzbt51qm5YzsymwPTkgeUgD8fByXQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\profiles\\2_20251028222457_fdasf.png"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/site.css",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\jygwt54bso-grav12itif.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000429737860"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2326"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ff3DTDGtlad373glOBBnYuI90M1Cq25dKUSrjhh31Mw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"PJEPJCkSOTUyvzgqzPlgH2imIMJORHn1CDX99m1U0+8=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PJEPJCkSOTUyvzgqzPlgH2imIMJORHn1CDX99m1U0+8="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9389"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PJEPJCkSOTUyvzgqzPlgH2imIMJORHn1CDX99m1U0+8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PJEPJCkSOTUyvzgqzPlgH2imIMJORHn1CDX99m1U0+8="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\jygwt54bso-grav12itif.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2326"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ff3DTDGtlad373glOBBnYuI90M1Cq25dKUSrjhh31Mw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ff3DTDGtlad373glOBBnYuI90M1Cq25dKUSrjhh31Mw="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.grav12itif.css",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\jygwt54bso-grav12itif.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000429737860"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2326"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ff3DTDGtlad373glOBBnYuI90M1Cq25dKUSrjhh31Mw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"PJEPJCkSOTUyvzgqzPlgH2imIMJORHn1CDX99m1U0+8=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "grav12itif"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PJEPJCkSOTUyvzgqzPlgH2imIMJORHn1CDX99m1U0+8="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.grav12itif.css",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9389"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PJEPJCkSOTUyvzgqzPlgH2imIMJORHn1CDX99m1U0+8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "grav12itif"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PJEPJCkSOTUyvzgqzPlgH2imIMJORHn1CDX99m1U0+8="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.grav12itif.css.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\jygwt54bso-grav12itif.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2326"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ff3DTDGtlad373glOBBnYuI90M1Cq25dKUSrjhh31Mw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "grav12itif"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ff3DTDGtlad373glOBBnYuI90M1Cq25dKUSrjhh31Mw="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.7m23mmqjst.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\7yo9tsbsky-7m23mmqjst.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.005714285714"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "174"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rG+Lb5Cbi/hHoRKW8vEzmJ+lMQ2yHqyNbna9jcpt+Uc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"AYK5qVcAbQWIolaO4ueSvR9zavp9v6WnXn0xjAWpam4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7m23mmqjst"
+        },
+        {
+          "Name": "label",
+          "Value": "js/site.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-AYK5qVcAbQWIolaO4ueSvR9zavp9v6WnXn0xjAWpam4="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.7m23mmqjst.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\js\\site.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "222"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AYK5qVcAbQWIolaO4ueSvR9zavp9v6WnXn0xjAWpam4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7m23mmqjst"
+        },
+        {
+          "Name": "label",
+          "Value": "js/site.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-AYK5qVcAbQWIolaO4ueSvR9zavp9v6WnXn0xjAWpam4="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.7m23mmqjst.js.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\7yo9tsbsky-7m23mmqjst.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "174"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rG+Lb5Cbi/hHoRKW8vEzmJ+lMQ2yHqyNbna9jcpt+Uc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7m23mmqjst"
+        },
+        {
+          "Name": "label",
+          "Value": "js/site.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-rG+Lb5Cbi/hHoRKW8vEzmJ+lMQ2yHqyNbna9jcpt+Uc="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\7yo9tsbsky-7m23mmqjst.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.005714285714"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "174"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rG+Lb5Cbi/hHoRKW8vEzmJ+lMQ2yHqyNbna9jcpt+Uc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"AYK5qVcAbQWIolaO4ueSvR9zavp9v6WnXn0xjAWpam4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-AYK5qVcAbQWIolaO4ueSvR9zavp9v6WnXn0xjAWpam4="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\js\\site.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "222"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AYK5qVcAbQWIolaO4ueSvR9zavp9v6WnXn0xjAWpam4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-AYK5qVcAbQWIolaO4ueSvR9zavp9v6WnXn0xjAWpam4="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.js.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\7yo9tsbsky-7m23mmqjst.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "174"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rG+Lb5Cbi/hHoRKW8vEzmJ+lMQ2yHqyNbna9jcpt+Uc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-rG+Lb5Cbi/hHoRKW8vEzmJ+lMQ2yHqyNbna9jcpt+Uc="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/css/bootstrap.min.css",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\24cndmxhhi-hfj8g4id1n.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.007092198582"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "140"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"cv9+JbHkvy1Gl7/RFyvtkaG53kwWeK8XrV8P9l3URic=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"o+vv26iqiITiPD7GqMJdLa8hSUoaME0c0ii+BQOmiko=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-o+vv26iqiITiPD7GqMJdLa8hSUoaME0c0ii+BQOmiko="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/css/bootstrap.min.css",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "170"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"o+vv26iqiITiPD7GqMJdLa8hSUoaME0c0ii+BQOmiko=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-o+vv26iqiITiPD7GqMJdLa8hSUoaME0c0ii+BQOmiko="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/css/bootstrap.min.css.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\24cndmxhhi-hfj8g4id1n.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "140"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"cv9+JbHkvy1Gl7/RFyvtkaG53kwWeK8XrV8P9l3URic=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-cv9+JbHkvy1Gl7/RFyvtkaG53kwWeK8XrV8P9l3URic="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/css/bootstrap.min.hfj8g4id1n.css",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\24cndmxhhi-hfj8g4id1n.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.007092198582"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "140"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"cv9+JbHkvy1Gl7/RFyvtkaG53kwWeK8XrV8P9l3URic=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"o+vv26iqiITiPD7GqMJdLa8hSUoaME0c0ii+BQOmiko=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hfj8g4id1n"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/dist/css/bootstrap.min.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-o+vv26iqiITiPD7GqMJdLa8hSUoaME0c0ii+BQOmiko="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/css/bootstrap.min.hfj8g4id1n.css",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "170"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"o+vv26iqiITiPD7GqMJdLa8hSUoaME0c0ii+BQOmiko=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hfj8g4id1n"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/dist/css/bootstrap.min.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-o+vv26iqiITiPD7GqMJdLa8hSUoaME0c0ii+BQOmiko="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/css/bootstrap.min.hfj8g4id1n.css.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\24cndmxhhi-hfj8g4id1n.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "140"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"cv9+JbHkvy1Gl7/RFyvtkaG53kwWeK8XrV8P9l3URic=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hfj8g4id1n"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/dist/css/bootstrap.min.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-cv9+JbHkvy1Gl7/RFyvtkaG53kwWeK8XrV8P9l3URic="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.1iju49pxjl.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\1k3pf4b2dm-1iju49pxjl.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.007092198582"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "140"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lVW9OcXIlwEnVcrybbAKvOLFreW1KulyQb0+xSAn0LI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"xymO5g2pMvXP/bUZpP4LTt3IrDQ/41qfiQKPU60OWhA=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1iju49pxjl"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/dist/js/bootstrap.bundle.min.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xymO5g2pMvXP/bUZpP4LTt3IrDQ/41qfiQKPU60OWhA="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.1iju49pxjl.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "168"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xymO5g2pMvXP/bUZpP4LTt3IrDQ/41qfiQKPU60OWhA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1iju49pxjl"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/dist/js/bootstrap.bundle.min.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xymO5g2pMvXP/bUZpP4LTt3IrDQ/41qfiQKPU60OWhA="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.1iju49pxjl.js.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\1k3pf4b2dm-1iju49pxjl.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "140"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lVW9OcXIlwEnVcrybbAKvOLFreW1KulyQb0+xSAn0LI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1iju49pxjl"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/dist/js/bootstrap.bundle.min.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lVW9OcXIlwEnVcrybbAKvOLFreW1KulyQb0+xSAn0LI="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\1k3pf4b2dm-1iju49pxjl.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.007092198582"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "140"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lVW9OcXIlwEnVcrybbAKvOLFreW1KulyQb0+xSAn0LI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"xymO5g2pMvXP/bUZpP4LTt3IrDQ/41qfiQKPU60OWhA=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xymO5g2pMvXP/bUZpP4LTt3IrDQ/41qfiQKPU60OWhA="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "168"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xymO5g2pMvXP/bUZpP4LTt3IrDQ/41qfiQKPU60OWhA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xymO5g2pMvXP/bUZpP4LTt3IrDQ/41qfiQKPU60OWhA="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.js.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\1k3pf4b2dm-1iju49pxjl.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "140"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lVW9OcXIlwEnVcrybbAKvOLFreW1KulyQb0+xSAn0LI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lVW9OcXIlwEnVcrybbAKvOLFreW1KulyQb0+xSAn0LI="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.2t9attl33k.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\84qffqage1-2t9attl33k.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006329113924"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "157"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4wAo0JmANZFmkSE4WBvrwMXkcQnqtoYgdeZkhyPvvF4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"2s5yXvhaDS+7McN3WfLLe+IzFGSQVPSxzNXGmHcQfqE=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2t9attl33k"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-2s5yXvhaDS+7McN3WfLLe+IzFGSQVPSxzNXGmHcQfqE="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.2t9attl33k.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "200"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2s5yXvhaDS+7McN3WfLLe+IzFGSQVPSxzNXGmHcQfqE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2t9attl33k"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-2s5yXvhaDS+7McN3WfLLe+IzFGSQVPSxzNXGmHcQfqE="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.2t9attl33k.js.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\84qffqage1-2t9attl33k.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "157"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4wAo0JmANZFmkSE4WBvrwMXkcQnqtoYgdeZkhyPvvF4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2t9attl33k"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4wAo0JmANZFmkSE4WBvrwMXkcQnqtoYgdeZkhyPvvF4="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\84qffqage1-2t9attl33k.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006329113924"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "157"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4wAo0JmANZFmkSE4WBvrwMXkcQnqtoYgdeZkhyPvvF4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"2s5yXvhaDS+7McN3WfLLe+IzFGSQVPSxzNXGmHcQfqE=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-2s5yXvhaDS+7McN3WfLLe+IzFGSQVPSxzNXGmHcQfqE="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "200"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2s5yXvhaDS+7McN3WfLLe+IzFGSQVPSxzNXGmHcQfqE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-2s5yXvhaDS+7McN3WfLLe+IzFGSQVPSxzNXGmHcQfqE="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\84qffqage1-2t9attl33k.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "157"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4wAo0JmANZFmkSE4WBvrwMXkcQnqtoYgdeZkhyPvvF4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4wAo0JmANZFmkSE4WBvrwMXkcQnqtoYgdeZkhyPvvF4="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery-validation/dist/jquery.validate.min.frn32bbx1y.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\mdlarpwgaw-frn32bbx1y.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006802721088"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "146"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SVLtZu7aoNtDMUJMc0klz5jht0+NC3N74FyTKlGerHw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"9SZgBqbzH8KSoFco6yCM5rpBtZSC+UzjFrtOYPYTAFU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "frn32bbx1y"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/jquery-validation/dist/jquery.validate.min.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9SZgBqbzH8KSoFco6yCM5rpBtZSC+UzjFrtOYPYTAFU="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery-validation/dist/jquery.validate.min.frn32bbx1y.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "176"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9SZgBqbzH8KSoFco6yCM5rpBtZSC+UzjFrtOYPYTAFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "frn32bbx1y"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/jquery-validation/dist/jquery.validate.min.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9SZgBqbzH8KSoFco6yCM5rpBtZSC+UzjFrtOYPYTAFU="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery-validation/dist/jquery.validate.min.frn32bbx1y.js.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\mdlarpwgaw-frn32bbx1y.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "146"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SVLtZu7aoNtDMUJMc0klz5jht0+NC3N74FyTKlGerHw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "frn32bbx1y"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/jquery-validation/dist/jquery.validate.min.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-SVLtZu7aoNtDMUJMc0klz5jht0+NC3N74FyTKlGerHw="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery-validation/dist/jquery.validate.min.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\mdlarpwgaw-frn32bbx1y.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006802721088"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "146"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SVLtZu7aoNtDMUJMc0klz5jht0+NC3N74FyTKlGerHw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"9SZgBqbzH8KSoFco6yCM5rpBtZSC+UzjFrtOYPYTAFU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9SZgBqbzH8KSoFco6yCM5rpBtZSC+UzjFrtOYPYTAFU="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery-validation/dist/jquery.validate.min.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "176"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9SZgBqbzH8KSoFco6yCM5rpBtZSC+UzjFrtOYPYTAFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9SZgBqbzH8KSoFco6yCM5rpBtZSC+UzjFrtOYPYTAFU="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery-validation/dist/jquery.validate.min.js.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\mdlarpwgaw-frn32bbx1y.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "146"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SVLtZu7aoNtDMUJMc0klz5jht0+NC3N74FyTKlGerHw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-SVLtZu7aoNtDMUJMc0klz5jht0+NC3N74FyTKlGerHw="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery/dist/jquery.min.6t9nxjw50e.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\6sgo9wl7pa-6t9nxjw50e.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.007246376812"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "137"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6ymgcSgQQPDO4lQ06Rc2lxMuC3j1mzJkZfL89a0lI4c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ar5J45SCacQBdmGruTqj0IjC+Bpx0S9xqqtVYkp4SEc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6t9nxjw50e"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/jquery/dist/jquery.min.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ar5J45SCacQBdmGruTqj0IjC+Bpx0S9xqqtVYkp4SEc="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery/dist/jquery.min.6t9nxjw50e.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "167"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ar5J45SCacQBdmGruTqj0IjC+Bpx0S9xqqtVYkp4SEc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6t9nxjw50e"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/jquery/dist/jquery.min.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ar5J45SCacQBdmGruTqj0IjC+Bpx0S9xqqtVYkp4SEc="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery/dist/jquery.min.6t9nxjw50e.js.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\6sgo9wl7pa-6t9nxjw50e.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6ymgcSgQQPDO4lQ06Rc2lxMuC3j1mzJkZfL89a0lI4c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6t9nxjw50e"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/jquery/dist/jquery.min.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-6ymgcSgQQPDO4lQ06Rc2lxMuC3j1mzJkZfL89a0lI4c="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery/dist/jquery.min.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\6sgo9wl7pa-6t9nxjw50e.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.007246376812"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "137"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6ymgcSgQQPDO4lQ06Rc2lxMuC3j1mzJkZfL89a0lI4c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ar5J45SCacQBdmGruTqj0IjC+Bpx0S9xqqtVYkp4SEc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ar5J45SCacQBdmGruTqj0IjC+Bpx0S9xqqtVYkp4SEc="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery/dist/jquery.min.js",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "167"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ar5J45SCacQBdmGruTqj0IjC+Bpx0S9xqqtVYkp4SEc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ar5J45SCacQBdmGruTqj0IjC+Bpx0S9xqqtVYkp4SEc="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery/dist/jquery.min.js.gz",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\obj\\Debug\\net9.0\\compressed\\6sgo9wl7pa-6t9nxjw50e.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6ymgcSgQQPDO4lQ06Rc2lxMuC3j1mzJkZfL89a0lI4c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-6ymgcSgQQPDO4lQ06Rc2lxMuC3j1mzJkZfL89a0lI4c="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.jpg",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "64747"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QQx/FKepxWdhcdFwnhjIMP8EA5JM0qcTKHKeuDLEs8c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-QQx/FKepxWdhcdFwnhjIMP8EA5JM0qcTKHKeuDLEs8c="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.lz8r684ywz.jpg",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "64747"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QQx/FKepxWdhcdFwnhjIMP8EA5JM0qcTKHKeuDLEs8c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lz8r684ywz"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/1_1_20251028220913_f4bbf7e5c88a4a50b82c33bcc0c0ffbc.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-QQx/FKepxWdhcdFwnhjIMP8EA5JM0qcTKHKeuDLEs8c="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/2_1_20251028211922_553329645_875938414875236_687263953861341063_n.0itdbuccgt.jpg",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\2_1_20251028211922_553329645_875938414875236_687263953861341063_n.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "56062"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mLlGHD9/p1Vr/2Zzc1P7vhOB9sqb9cx/s8JCX1n6ELs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0itdbuccgt"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/2_1_20251028211922_553329645_875938414875236_687263953861341063_n.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mLlGHD9/p1Vr/2Zzc1P7vhOB9sqb9cx/s8JCX1n6ELs="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/2_1_20251028211922_553329645_875938414875236_687263953861341063_n.jpg",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\2_1_20251028211922_553329645_875938414875236_687263953861341063_n.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "56062"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mLlGHD9/p1Vr/2Zzc1P7vhOB9sqb9cx/s8JCX1n6ELs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mLlGHD9/p1Vr/2Zzc1P7vhOB9sqb9cx/s8JCX1n6ELs="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/profiles/1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.irysmusxbm.jpg",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "115028"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/qx2FmjLDYV8MDhycZ90haE5by+7X2eo8cRKyYBey6o=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "irysmusxbm"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/profiles/1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/qx2FmjLDYV8MDhycZ90haE5by+7X2eo8cRKyYBey6o="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/profiles/1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\1_20251028222917_MV5BMzA4ODRlMjktMDEyNS00NTg5LWEwYTAtNTExODI1ZDE2ZmYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "115028"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/qx2FmjLDYV8MDhycZ90haE5by+7X2eo8cRKyYBey6o=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/qx2FmjLDYV8MDhycZ90haE5by+7X2eo8cRKyYBey6o="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/profiles/2_20251028221559_fdasf.png",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221559_fdasf.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "371431"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pAF5l83XrKa+2sbzbt51qm5YzsymwPTkgeUgD8fByXQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-pAF5l83XrKa+2sbzbt51qm5YzsymwPTkgeUgD8fByXQ="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/profiles/2_20251028221559_fdasf.w35ud7a9js.png",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221559_fdasf.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "371431"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pAF5l83XrKa+2sbzbt51qm5YzsymwPTkgeUgD8fByXQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "w35ud7a9js"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/profiles/2_20251028221559_fdasf.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-pAF5l83XrKa+2sbzbt51qm5YzsymwPTkgeUgD8fByXQ="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/profiles/2_20251028221614_fdasf.png",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221614_fdasf.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "371431"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pAF5l83XrKa+2sbzbt51qm5YzsymwPTkgeUgD8fByXQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-pAF5l83XrKa+2sbzbt51qm5YzsymwPTkgeUgD8fByXQ="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/profiles/2_20251028221614_fdasf.w35ud7a9js.png",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028221614_fdasf.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "371431"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pAF5l83XrKa+2sbzbt51qm5YzsymwPTkgeUgD8fByXQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "w35ud7a9js"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/profiles/2_20251028221614_fdasf.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-pAF5l83XrKa+2sbzbt51qm5YzsymwPTkgeUgD8fByXQ="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/profiles/2_20251028222457_fdasf.png",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028222457_fdasf.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "371431"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pAF5l83XrKa+2sbzbt51qm5YzsymwPTkgeUgD8fByXQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-pAF5l83XrKa+2sbzbt51qm5YzsymwPTkgeUgD8fByXQ="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/profiles/2_20251028222457_fdasf.w35ud7a9js.png",
+      "AssetFile": "C:\\Users\\IDDimov21\\RiderProjects\\project_sqlite_updated\\project\\LMS.PLL\\wwwroot\\uploads\\profiles\\2_20251028222457_fdasf.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "371431"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pAF5l83XrKa+2sbzbt51qm5YzsymwPTkgeUgD8fByXQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 07:21:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "w35ud7a9js"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/profiles/2_20251028222457_fdasf.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-pAF5l83XrKa+2sbzbt51qm5YzsymwPTkgeUgD8fByXQ="
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+@model SubmitAssignmentViewModel
+@{
+    ViewData["Title"] = "Submit Assignment";
+}
+
+<div class="content-header">
+    <div>
+        <h1 class="page-title">Submit Assignment</h1>
+        <p style="color: #6c757d; margin: 5px 0 0 0;">@Model.AssignmentTitle</p>
+    </div>
+    <div class="user-info">
+        <a href="javascript:history.back()" class="btn-outline">
+            <i class="fas fa-arrow-left"></i> Back
+        </a>
+    </div>
+</div>
+
+<div style="max-width: 800px; margin: 0 auto;">
+    <!-- Assignment Details -->
+    <div style="background: white; border-radius: 8px; padding: 25px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 25px;">
+        <h3 style="color: #2c3e50; margin-bottom: 15px;">
+            <i class="fas fa-tasks" style="margin-right: 10px; color: #00bcd4;"></i>
+            Assignment Details
+        </h3>
+        <div style="margin-bottom: 15px;">
+            <strong style="color: #2c3e50;">Description:</strong>
+            <p style="color: #6c757d; margin-top: 5px; line-height: 1.6;">@Model.AssignmentDescription</p>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+            <div>
+                <strong style="color: #2c3e50;">Due Date:</strong>
+                <p style="color: #6c757d; margin-top: 5px;">
+                    <i class="fas fa-calendar-alt" style="margin-right: 5px;"></i>
+                    @Model.DueDate.ToString("MMM dd, yyyy 'at' h:mm tt")
+                </p>
+            </div>
+            <div>
+                <strong style="color: #2c3e50;">Maximum Points:</strong>
+                <p style="color: #6c757d; margin-top: 5px;">
+                    <i class="fas fa-star" style="margin-right: 5px;"></i>
+                    @Model.MaxPoints points
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Submission Form -->
+    <div style="background: white; border-radius: 8px; padding: 30px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+        <form asp-action="SubmitAssignment" method="post" enctype="multipart/form-data">
+            <input asp-for="AssignmentId" type="hidden" />
+            <input asp-for="AssignmentTitle" type="hidden" />
+            <input asp-for="AssignmentDescription" type="hidden" />
+            <input asp-for="DueDate" type="hidden" />
+            <input asp-for="MaxPoints" type="hidden" />
+            
+            <div style="margin-bottom: 25px;">
+                <label asp-for="Content" style="display: block; margin-bottom: 8px; font-weight: 600; color: #2c3e50;">
+                    <i class="fas fa-edit" style="margin-right: 8px; color: #00bcd4;"></i>
+                    Your Submission
+                </label>
+                <textarea asp-for="Content" rows="8" 
+                          style="width: 100%; padding: 12px 15px; border: 2px solid #e1e5e9; border-radius: 8px; font-size: 1rem; transition: border-color 0.3s ease; resize: vertical;"
+                          placeholder="Write your assignment response here..."></textarea>
+                <span asp-validation-for="Content" style="color: #dc3545; font-size: 0.9rem;"></span>
+            </div>
+
+            <!-- File Upload Section -->
+            <div style="margin-bottom: 30px;">
+                <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #2c3e50;">
+                    <i class="fas fa-file-upload" style="margin-right: 8px; color: #00bcd4;"></i>
+                    Upload Files (Optional)
+                </label>
+                <div style="border: 2px dashed #00bcd4; border-radius: 8px; padding: 30px; text-align: center; background: #f8f9fa;">
+                    <i class="fas fa-cloud-upload-alt" style="font-size: 2rem; color: #00bcd4; margin-bottom: 15px;"></i>
+                    <p style="color: #6c757d; margin-bottom: 15px;">Choose files to upload with your submission</p>
+                    <input asp-for="File" type="file" accept=".pdf,.doc,.docx,.txt,.jpg,.jpeg,.png,.zip" 
+                           style="display: none;" id="fileInput" />
+                    <button type="button" onclick="document.getElementById('fileInput').click()" 
+                            style="background: #00bcd4; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;">
+                        <i class="fas fa-plus"></i> Choose Files
+                    </button>
+                </div>
+                <div id="fileList" style="margin-top: 15px;"></div>
+                <small style="color: #6c757d; font-size: 0.8rem;">
+                    Accepted formats: PDF, DOC, DOCX, TXT, JPG, JPEG, PNG, ZIP
+                </small>
+            </div>
+
+            <!-- Submission Guidelines -->
+            <div style="margin-bottom: 30px; padding: 20px; background: #e3f2fd; border-radius: 8px; border-left: 4px solid #00bcd4;">
+                <h4 style="color: #2c3e50; margin-bottom: 10px;">
+                    <i class="fas fa-info-circle" style="margin-right: 8px; color: #00bcd4;"></i>
+                    Submission Guidelines
+                </h4>
+                <ul style="color: #6c757d; margin: 0; padding-left: 20px;">
+                    <li>Make sure your submission is complete before submitting</li>
+                    <li>You can resubmit if you need to make changes</li>
+                    <li>Files should be clearly named and relevant to the assignment</li>
+                    <li>Late submissions may be subject to grade penalties</li>
+                </ul>
+            </div>
+
+            <div style="display: flex; gap: 15px; justify-content: flex-end;">
+                <a href="javascript:history.back()" 
+                   style="padding: 12px 25px; background: #6c757d; color: white; text-decoration: none; border-radius: 8px; font-weight: 500;">
+                    Cancel
+                </a>
+                <button type="submit" 
+                        style="padding: 12px 25px; background: #00bcd4; color: white; border: none; border-radius: 8px; font-weight: 500; cursor: pointer;">
+                    <i class="fas fa-paper-plane"></i> Submit Assignment
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    // File upload handling
+    document.getElementById('fileInput').addEventListener('change', function(e) {
+        const file = e.target.files[0];
+        const fileList = document.getElementById('fileList');
+        
+        if (file) {
+            fileList.innerHTML = `
+                <div style="display: flex; align-items: center; padding: 10px; background: white; border-radius: 5px; border: 1px solid #e1e5e9;">
+                    <i class="fas fa-file" style="margin-right: 10px; color: #00bcd4;"></i>
+                    <span style="flex: 1; color: #2c3e50;">${file.name}</span>
+                    <span style="color: #6c757d; font-size: 0.9rem;">${(file.size / 1024 / 1024).toFixed(2)} MB</span>
+                </div>
+            `;
+        } else {
+            fileList.innerHTML = '';
+        }
+    });
+</script>
